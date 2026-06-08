@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="DIW Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify The DIW Dataset Type In Metric Widget [QAA-TC-624,QAA-TC-638,QAA-TC-640,QAA-TC-641]">
+        <parameter name="TC_ID" value="QAA-TC-624"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyTheDIWDatasetTypeInMetricWidget"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Duplicate Rule[QAA-TC-485]">
+        <parameter name="TC_ID" value="QAA-TC-485"/>
+        <classes>
+            <class name="Test.DIW_Duplicate_Rule">
+                <methods>
+                    <include name="verifyDuplicateRuleForDIW"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

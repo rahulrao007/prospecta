@@ -1,0 +1,19 @@
+-------------------------------------------------------------------------------
+Test set: TestSuite
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 178.377 s <<< FAILURE! - in TestSuite
+Test.MaterialMasterTestcases.verifyAutoClaimFunctionality[QAR](1)  Time elapsed: 172.2 s  <<< FAILURE!
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //p[@class='xsmall strong ng-star-inserted']//..//..//..//input' (tried for 150 second(s) with 500 milliseconds interval)
+	at Prospecta@0.0.1-SNAPSHOT/Test.MaterialMasterTestcases.verifyAutoClaimFunctionality(MaterialMasterTestcases.java:353)
+Caused by: org.openqa.selenium.NoSuchElementException: 
+no such element: Unable to locate element: {"method":"xpath","selector":"//p[@class='xsmall strong ng-star-inserted']//..//..//..//input"}
+  (Session info: chrome=139.0.7258.139)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [83c945dcc6ff6d09fcb351014aa5ac14, findElement {value=//p[@class='xsmall strong ng-star-inserted']//..//..//..//input, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: /var/folders/tp/lpr_ldk5273...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65091}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65091/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 83c945dcc6ff6d09fcb351014aa5ac14
+	at Prospecta@0.0.1-SNAPSHOT/Test.MaterialMasterTestcases.verifyAutoClaimFunctionality(MaterialMasterTestcases.java:353)
+

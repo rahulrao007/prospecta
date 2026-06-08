@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Description Generation Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="To verify Description generator manually [QAA-TC-558]">
+        <parameter name="TC_ID" value="QAA-TC-558"/>
+        <classes>
+            <class name="Test.DescriptionRuleTestcases">
+                <methods>
+                    <include name="verifyInCaseOfDescriptionGeneratorNotActiveUserAbleToEnterShortAndLongDescriptionManually" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Description rule with Integration for Creation And  Change [QAA-TC-560]">
+        <parameter name="TC_ID" value="QAA-TC-560"/>
+        <classes>
+            <class name="Test.DescriptionRuleTestcases">
+                <methods>
+                    <include name="verifyDescriptionRuleWithIntegration" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Description Rule (Multilingual) [QAA-TC-556 ]">
+        <parameter name="TC_ID" value="QAA-TC-556" />
+        <classes>
+            <class name="Test.DescriptionRuleTestcases">
+                <methods>
+                    <include name="toVerifyDescriptionRuleMultilingual" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To Verify Ignore Word Functionality On Short Description Material master [QAA-TC-741]">
+        <parameter name="TC_ID" value="QAA-TC-741" />
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="toVerifyIgnoreWordFunctionalityOnShortDescriptionMaterialMaster" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To Verify Ignore Word Functionality On Text Field Platform Object [QAA-TC-790]">
+        <parameter name="TC_ID" value="QAA-TC-790" />
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="toVerifyIgnoreWordFunctionalityOnTextFieldPlatformObject" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

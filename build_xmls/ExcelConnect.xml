@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ExcelConnectScenarios" verbose="10" allow-return-values="false">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+	 <test name="QAA-454- Multiple Dynamic classes in excel">
+		<parameter name="TC_ID" value="QAA-TC-610"/>
+		<classes>
+			<class name="Test.ExcelConnectTestCases">
+				<methods>
+					<include name="verifyMultiDynamicClassInExcel_TC_610" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	 <!--<test name="QAA-454 - dynamic classes in excel">
+		<parameter name="TC_ID" value="QAA-TC-632"/>-->
+
+	<test name="QAA-454- Multi-Dynamic classes in excel1">
+		<parameter name="TC_ID" value="QAA-TC-161"/>
+		<classes>
+			<class name="Test.ExcelConnectTestCases">
+				<methods>
+					<include name="verifyCopyWithRejectionInDynamicClassInExcel_771" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+<!--	-->
+<!--	 <test name="QAA-454 - dynamic classes in excel-TC_625">-->
+<!--		<parameter name="TC_ID" value="QAA-TC-632"/>-->
+<!--		<classes>-->
+<!--			<class name="Test.ExcelConnectTestCases">-->
+<!--				<methods>-->
+<!--					<include name="verifyDynamicClassInExcel_TC_632" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+<!--	-->
+<!--	 <test name="QAA-454- Static classes in excel">-->
+<!--		<parameter name="TC_ID" value="QAA-TC-625"/>-->
+<!--		<classes>-->
+<!--			<class name="Test.ExcelConnectTestCases">-->
+<!--				<methods>-->
+<!--					<include name="verifyStaticClassInExcel_TC_625" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+	
+	 <test name="verifyCopyWithRejectionInDynamicClassInExcel_771 [QAA-TC-771]">
+		<parameter name="TC_ID" value="QAA-TC-771"/>
+		<classes>
+			<class name="Test.ExcelConnectTestCases">
+				<methods>
+					<include name="verifyCopyWithRejectionInDynamicClassInExcel_771" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+<!--	<test name="verify Daxe on Excel">-->
+<!--	 	<parameter name="TC_ID" value="QAA-TC-604"/>-->
+<!--     	<classes>-->
+<!--   			<class name="Test.ExcelConnectTestCases">-->
+<!--	   			<methods>-->
+<!--	   				<include name="to_Verify_DAXE"/>-->
+<!--	   			</methods>-->
+<!--   			</class>-->
+<!--     	</classes>-->
+<!--	</test>-->
+
+<!--	<test name="verify UDR on Excel">-->
+<!--		<parameter name="TC_ID" value="QAA-TC-605"/>-->
+<!--		<classes>-->
+<!--   			<class name="Test.ExcelConnectTestCases">-->
+<!--	   			<methods>-->
+<!--	   				<include name="to_Verify_UDR"/>-->
+<!--	   			</methods>-->
+<!--   			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+<!--	<test name="verify UDR on Excel">	-->
+<!--		<parameter name="TC_ID" value="QAA-TC-605"/>-->
+<!--		<classes>-->
+<!--   			<class name="Test.ExcelConnectTestCases">-->
+<!--	   			<methods>-->
+<!--	   				<include name="to_Verify_UDR"/>-->
+<!--	   			</methods>-->
+<!--   			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+		<test name="verify Description Rule with Integration on Excel">
+			<parameter name="TC_ID" value="QAA-TC-162"/>
+			<classes>
+		   		<class name="Test.ExcelConnectTestCases">
+			   		<methods>
+			   			<include name="toVerifyDescriptionRuleWithIntegration"/>
+			   		</methods>
+		   		</class>
+			</classes>
+		</test>
+		<test name="verify Description Rule(Multilingual) on Excel">
+			<parameter name="TC_ID" value="QAA-TC-166"/>
+			<classes>
+	   			<class name="Test.ExcelConnectTestCases">
+		   			<methods>
+		   				<include name="to_Verify_Multilingual_Description_Rule_With_Excel"/>
+		   			</methods>
+	   			</class>
+			</classes>
+		</test>
+		<test name="verifyData Restriction Only Allow Extension NewOrglevels AtLeast Scenario on Excel">
+		<parameter name="TC_ID" value="QAA-TC-728" />
+		<classes>
+			<class name="Test.ExcelConnectTestCases">
+				<methods>
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_At_Least_One_Initiator_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_At_Least_One_Reviewer_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_At_Least_One_Approver_Step" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="verifyData Restriction Only Allow Extension NewOrglevels Atmost Scenario on Excel">
+        <parameter name="TC_ID" value="QAA-TC-729"/>
+        <classes>
+            <class name="Test.ExcelConnectTestCases">
+                <methods>
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_At_Most_One_Initiator_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_At_Most_One_Reviewer_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_At_Most_One_Approver_Step" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verifyData Restriction Only Allow Extension NewOrglevels Exactly Scenario on Excel">
+        <parameter name="TC_ID" value="QAA-TC-724"/>
+        <classes>
+            <class name="Test.ExcelConnectTestCases">				
+                <methods>
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_Exactly_One_Initiator_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_Exactly_One_Reviewer_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_New_Orglevels_Exactly_One_Approver_Step" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+	<test name="verifyData Restriction Only allow updates for existing org levels-Exactly one">
+        <parameter name="TC_ID" value="QAA-TC-639"/>
+        <classes>
+            <class name="Test.ExcelConnectTestCases">				
+                <methods>
+					<include name="verifyData_Restriction_Only_Allow_Update_For_Existing_OrgLevel_Exactly_One_Initiator_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Update_For_Existing_OrgLevel_Exactly_One_Reviewer_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Update_For_Existing_OrgLevel_Exactly_One_Approver_Step" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="QAA-TC-712- Hierarchy scenarios Update and Extend">
+		<parameter name="TC_ID" value="QAA-TC-712"/>
+		<classes>
+			<class name="Test.ExcelConnectTestCases">
+				<methods>
+					<include name="verifyData_Restriction_Only_Allow_Extension_Or_Updates_For_OrgLevel_Initiator_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_Or_Updates_For_OrgLevel_Reviewer_Step" />
+					<include name="verifyData_Restriction_Only_Allow_Extension_Or_Updates_For_OrgLevel_Approver_Step" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+</suite>

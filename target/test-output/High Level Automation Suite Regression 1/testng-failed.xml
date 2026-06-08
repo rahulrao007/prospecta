@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" parallel="tests" name="Failed suite [High Level Automation Suite Regression 1]" guice-stage="DEVELOPMENT" allow-return-values="true" verbose="0">
+  <parameter name="env" value="QAR"/>
+  <listeners>
+    <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+    <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+  </listeners>
+  <test thread-count="1" parallel="tests" name="Verifying Auto claim functionality [QAA-TC-386](failed)" verbose="0">
+    <parameter name="TC_ID" value="QAA-TC-386"/>
+    <classes>
+      <class name="Test.MaterialMasterTestcases">
+        <methods>
+          <include name="tearDown"/>
+          <include name="verifyAutoClaimFunctionality" invocation-numbers="0"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- Test.MaterialMasterTestcases -->
+    </classes>
+  </test> <!-- Verifying Auto claim functionality [QAA-TC-386](failed) -->
+</suite> <!-- Failed suite [High Level Automation Suite Regression 1] -->

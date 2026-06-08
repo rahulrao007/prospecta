@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Mdo Rest Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify Record Creation Through MDO Rest Functionality Error Status [QAA-455]">
+        <parameter name="TC_ID" value="QAA-455"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verifyRecordCreationThroughMDORestFunctionalityErrorStatus"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Creation Through MDO Rest Functionality Success Status [QAA-455]">
+        <parameter name="TC_ID" value="QAA-455"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verifyRecordCreationThroughMDORestFunctionalitySuccessStatus"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Creation Through MDO Rest Functionality Error and Success Status [QAA-455]">
+        <parameter name="TC_ID" value="QAA-455"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verifyRecordCreationThroughMDORestFunctionalitySuccessAndErrorStatus"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Creation Through MDO Rest Functionality Cross Dataset Module [QAA-455]">
+        <parameter name="TC_ID" value="QAA-455"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verifyRecordCreationThroughMDORestFunctionalityCrossDatasetModule"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

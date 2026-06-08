@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Packages Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify Dataset Roles Permissions Business Rules Flows And Defaults Movement Through Packages [QAA-TC-611]">
+        <parameter name="TC_ID" value="QAA-TC-611"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDatasetRolesPermissionsBusinessRulesFlowsAndDefaultsMovementThroughPackages"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Dataset Roles Permissions Movement Through Packages [QAA-TC-612]">
+        <parameter name="TC_ID" value="QAA-TC-612"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDatasetRolesPermissionsMovementThroughPackages"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

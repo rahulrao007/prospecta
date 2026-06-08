@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Workflows Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify that the user approves the record using user-id 'ashish.verma@prospecta.com' the record will directly move to the approver step Workflow_4 [QAA-TC-474]">
+        <parameter name="TC_ID" value="QAA-TC-474"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatTheUserApprovesTheRecordUsingSpecificUserIdTheRecordWillDirectlyMoveToTheApproverStepWorkFlow4" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify that if the record is rejected by selecting a step it's moving to the selected  Requestor step. [QAA-TC-473]">
+        <parameter name="TC_ID" value="QAA-TC-473"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatIfTheRecordIsRejectedBySelectingAStepItsMovingToTheSelectedRequestorStepWorkFlow4" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That The User Able To Find That If Field Value Is Less Than 5000 Then Record Will Move To Reviewer 1 Step Workflow_4 [QAA-TC-470]">
+        <parameter name="TC_ID" value="QAA-TC-470"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatTheUserAbleToFindThatIfFieldValueIsLessThan5000ThenRecordWillMoveToReviewer1StepWorkflow4" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify that if the record is rejected by selecting a step it's moving to the selected  Initiator step. [QAA-TC-473]">
+        <parameter name="TC_ID" value="QAA-TC-473"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatIfTheRecordIsRejectedBySelectingAStepItsMovingToTheSelectedInitiatorStepWorkFlow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That The User Able To Find That If Field Value Is Greater Than 5000 Then Record Will Move To Reviewer 2 Step Workflow_4 [QAA-TC-460]">
+        <parameter name="TC_ID" value="QAA-TC-460"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatTheUserAbleToFindThatIfFieldValueIsGreaterThan5000ThenRecordWillMoveToReviewer2StepWorkflow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Classification Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Initial cutover: To verify classification data upload [QAA-461] [QAA-TC-592]">
+        <parameter name="TC_ID" value="QAA-TC-592"/>
+        <classes>
+            <class name="Test.InitialCutoverClassifiacationDataUploadTestCases">
+                <methods>
+                    <include name="classificationDataUpload"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

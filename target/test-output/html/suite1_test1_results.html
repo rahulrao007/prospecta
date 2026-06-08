@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+        "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="" lang="">
+<head>
+  <title>Test Results Report - Verifying Auto claim functionality [QAA-TC-386]</title>
+  <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
+  <meta name="description" content="TestNG unit test results." />
+  <link href="reportng.css" rel="stylesheet" type="text/css" />
+    <script type="text/javascript" src="reportng.js"></script>
+</head>
+<body>
+<h1>Verifying Auto claim functionality [QAA-TC-386]</h1>
+<p>
+  Test duration: 177.817s
+</p>
+
+
+
+  <table class="resultsTable">
+    <tr><th colspan="3" class="header failed">Failed Tests</th></tr>
+          <tr>
+        <td colspan="3" class="group">Test.MaterialMasterTestcases</td>
+      </tr>
+            
+<tr>
+  <td class="method">
+                  verifyAutoClaimFunctionality
+      </td>
+  <td class="duration">
+    172.181s
+  </td>
+  <td class="result">
+        
+          <i>Method arguments: </i><span class="arguments">"QAR"</span><br />
+    
+            <div class="testOutput">
+                        &lt;font color = &apos;blue&apos;&gt;&lt;b&gt;&lt;u&gt;&lt;br&gt;QAA-TC-386: To verify Auto claim functionality&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;<br />
+                                &lt;br&gt;&lt;b&gt;Script start time: 2025/08/25 18:13:00&lt;/b&gt;<br />
+                                &lt;br&gt;Step 1 : Open the browser<br />
+                                &lt;br&gt;Step 2 : &lt;b&gt;Environment requested: QAR&lt;/b&gt;<br />
+                                &lt;br&gt;Step 3 : Enter the URL: https://fuse-int.masterdataonline.com/ngx-auth/en/index.html#/auth/AutoQA/enter-username<br />
+                                &lt;br&gt;Step 4 : &lt;b&gt;Entering username: Automate_initiator_1@prospecta.com&lt;/b&gt;<br />
+                                &lt;br&gt;&lt;b&gt;Script end time: 2025/08/25 18:15:52&lt;/b&gt;&lt;/br&gt;<br />
+                                &lt;font color = &apos;blue&apos;&gt;&lt;b&gt;&lt;u&gt;&lt;br&gt;&lt;font color = &apos;red&apos;&gt;&lt;b&gt;&lt;i&gt;&lt;u&gt;&lt;br&gt;Fail :: verifyAutoClaimFunctionality&lt;/u&gt;&lt;/i&gt;&lt;/b&gt;&lt;/font&gt;&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;<br />
+                                &lt;a href=&apos;https://app.testreport.io/qa-java-api/api/v1/user/getImage/SCREENSHOT/verifyAutoClaimFunctionality479.png&apos;&gt; &lt;img src=&apos;https://app.testreport.io/qa-java-api/api/v1/user/getImage/SCREENSHOT/verifyAutoClaimFunctionality479.png&apos; height=&apos;250&apos; width=&apos;500&apos;/&gt; &lt;/a&gt;<br />
+                                &lt;font color = &apos;blue&apos;&gt;&lt;b&gt;&lt;u&gt;&lt;br&gt;Failed Page URL: https://fuse-int.masterdataonline.com/ngx-auth/en/index.html#/auth/AutoQA/enter-username&lt;/u&gt;&lt;/b&gt;&lt;/font&gt;<br />
+                  </div>
+    
+
+        <a href="javascript:toggleElement('exception-0', 'block')" title="Click to expand/collapse"><b>org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator &apos;By.xpath: //p[@class=&apos;xsmall strong ng-star-inserted&apos;]//..//..//..//input&apos; (tried for 150 second(s) with 500 milliseconds interval)</b></a><br />
+    <div class="stackTrace" id="exception-0">
+              org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)<br />
+              org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)<br />
+              Prospecta@0.0.1-SNAPSHOT/Utils.Common.waitUntilElementToBeVisible(Common.java:464)<br />
+              Prospecta@0.0.1-SNAPSHOT/Page.LoginPage.userLoginProcess(LoginPage.java:53)<br />
+              Prospecta@0.0.1-SNAPSHOT/Page.LoginPage.initiator_SignIn(LoginPage.java:131)<br />
+              Prospecta@0.0.1-SNAPSHOT/Test.MaterialMasterTestcases.verifyAutoClaimFunctionality(MaterialMasterTestcases.java:353)<br />
+              java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br />
+              java.base/java.lang.reflect.Method.invoke(Method.java:580)<br />
+              org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)<br />
+              org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)<br />
+              org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)<br />
+              org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)<br />
+              org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)<br />
+              org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)<br />
+              org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)<br />
+              org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)<br />
+              java.base/java.util.ArrayList.forEach(ArrayList.java:1597)<br />
+              org.testng.TestRunner.privateRun(TestRunner.java:739)<br />
+              org.testng.TestRunner.run(TestRunner.java:614)<br />
+              org.testng.SuiteRunner.runTest(SuiteRunner.java:421)<br />
+              org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)<br />
+              org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)<br />
+              java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)<br />
+              java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br />
+              java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br />
+              java.base/java.lang.Thread.run(Thread.java:1575)<br />
+                    <b>Caused by: </b> <a href="javascript:toggleElement('exception-1', 'block')" title="Click to expand/collapse">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;xpath&quot;,&quot;selector&quot;:&quot;//p[@class=&apos;xsmall strong ng-star-inserted&apos;]//..//..//..//input&quot;}<br/>
+&nbsp; (Session info: chrome=139.0.7258.139)<br/>
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception<br/>
+Build info: version: &apos;4.24.0&apos;, revision: &apos;748ffc9bc3&apos;<br/>
+System info: os.name: &apos;Mac OS X&apos;, os.arch: &apos;aarch64&apos;, os.version: &apos;14.5&apos;, java.version: &apos;23.0.2&apos;<br/>
+Driver info: org.openqa.selenium.chrome.ChromeDriver<br/>
+Command: [83c945dcc6ff6d09fcb351014aa5ac14, findElement {value=//p[@class=&apos;xsmall strong ng-star-inserted&apos;]//..//..//..//input, using=xpath}]<br/>
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: /var/folders/tp/lpr_ldk5273...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65091}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65091/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}<br/>
+Session ID: 83c945dcc6ff6d09fcb351014aa5ac14</a><br />
+        <div class="stackTrace" id="exception-1">
+                      java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)<br />
+                      java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)<br />
+                      java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)<br />
+                      org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)<br />
+                      org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)<br />
+                      org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)<br />
+                      org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)<br />
+                      org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)<br />
+                      org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)<br />
+                      org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)<br />
+                      org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)<br />
+                      org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)<br />
+                      org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)<br />
+                      org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)<br />
+                      org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)<br />
+                      org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)<br />
+                      jdk.proxy2/jdk.proxy2.$Proxy34.isDisplayed(Unknown Source)<br />
+                      org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)<br />
+                      org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)<br />
+                      org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)<br />
+                      org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)<br />
+                      Prospecta@0.0.1-SNAPSHOT/Utils.Common.waitUntilElementToBeVisible(Common.java:464)<br />
+                      Prospecta@0.0.1-SNAPSHOT/Page.LoginPage.userLoginProcess(LoginPage.java:53)<br />
+                      Prospecta@0.0.1-SNAPSHOT/Page.LoginPage.initiator_SignIn(LoginPage.java:131)<br />
+                      Prospecta@0.0.1-SNAPSHOT/Test.MaterialMasterTestcases.verifyAutoClaimFunctionality(MaterialMasterTestcases.java:353)<br />
+                      java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)<br />
+                      java.base/java.lang.reflect.Method.invoke(Method.java:580)<br />
+                      org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)<br />
+                      org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)<br />
+                      org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)<br />
+                      org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)<br />
+                      org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)<br />
+                      org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)<br />
+                      org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)<br />
+                      org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)<br />
+                      java.base/java.util.ArrayList.forEach(ArrayList.java:1597)<br />
+                      org.testng.TestRunner.privateRun(TestRunner.java:739)<br />
+                      org.testng.TestRunner.run(TestRunner.java:614)<br />
+                      org.testng.SuiteRunner.runTest(SuiteRunner.java:421)<br />
+                      org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)<br />
+                      org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)<br />
+                      java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)<br />
+                      java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)<br />
+                      java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)<br />
+                      java.base/java.lang.Thread.run(Thread.java:1575)<br />
+                  </div>
+          </div>
+      </td>
+</tr>
+      </table>
+
+
+  
+</body>
+</html>

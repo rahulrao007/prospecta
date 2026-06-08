@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Dashboards Scenarios" verbose="10" parallel="tests"
+       thread-count="3" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+    <test name="To verify Dataset Reference Configuration">
+        <parameter name="TC_ID" value="QAA-TC-549-1" />
+       <classes>
+            <class name="Test.ExcelConnectTestCases">
+                <methods>
+<!--                    <include name="packageImportExportForThirdPartyValidationAndIntergartion" />-->
+                    <include name="verifyStaticClassInExcel_TC_625" />
+               </methods> 
+           </class> 
+        </classes>
+    </test></suite>

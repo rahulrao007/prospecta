@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Sanity cases" verbose="10" parallel="tests"
+       thread-count="1" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="verify Duplicate Rule With Warning Configuration[QAA-TC-796/TC-8989]">
+        <parameter name="TC_ID" value="QAA-TC-796"/>
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="verifyDuplicateRuleWithWarningConfiguration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify plant column is visible in Valuation and Storage in export functionality [QAA-598] [MDMF-TC-11421]">
+        <parameter name="TC_ID" value="MDMF-TC-11421"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyValuationAndStorageDataExportFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify Cross Dataset rule with Static value [QAA-599] [QAA-TC-791]">
+        <parameter name="TC_ID" value="QAA-TC-791"/>
+        <classes>
+            <class name="Test.CrossDataSetRuleTestCases">
+                <methods>
+                    <include name="verifyCrossDatasetWithStaticValue"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify that Search functionality in user information dataset type. [QAA-600] [MDMF-TC-11450]">
+        <parameter name="TC_ID" value="MDMF-TC-11450"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyThatSearchFunctionalityInUserInformationDatasetType"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify scheduling a scope functionality [QAA-618][MDMF-TC-8990/8991/8992/8993/8995/TC-8077/TC-8080/TC-8081]">
+        <parameter name="TC_ID" value="[MDMF-TC-8990/8991/8992/8993/8995/TC-8077/TC-8080/TC-8081]"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDeltaSyncScopeFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Description Rule Configuration[QAA-TC-801][QAA-TC-8757/TC-8762/TC-8764/TC-8765/TC-8766/TC-8768/TC-8935/TC-8759/TC-8760/TC-14417/TC-13976/TC-8767]">
+        <parameter name="TC_ID" value="QAA-TC-801"/>
+        <classes>
+            <class name="Test.DescriptionRuleTestcases">
+                <methods>
+                    <include name="verifyDescriptionRuleConfiguration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify Delete functionality of all Widget [QAA-621] [MDMF-TC-9858]">
+        <parameter name="TC_ID" value="MDMF-TC-9858"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyDeleteFunctionalityOfAllWidget"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Field Value If Filter Type Is Count Selected [MDMF-TC-9873]">
+        <parameter name="TC_ID" value="MDMF-TC-9873"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verify_Field_Value_If_Filter_Type_Is_Count_Selected"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify_If_User_Able_To_Add_Additional_Filter_In_Properties_Column[QAA-621][MDMF-TC-9877/MDMF-TC-9879/MDMF-TC-9880/MDMF-TC-9881]">
+        <parameter name="TC_ID" value="MDMF-TC-9877"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include
+                            name="verify_If_User_Able_To_Add_Additional_Filter_In_Properties_Column"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Row Ascending Descending Sorting Table[QAA-621][MDMF-TC-9893]">
+        <parameter name="TC_ID" value="MDMF-TC-9893"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include
+                            name="verify_Row_Ascending_Descending_Sorting_Table"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Default Filters In Table List[QAA-621][MDMF-TC-9895]">
+        <parameter name="TC_ID" value="MDMF-TC-9895"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include
+                            name="verify_Default_Filters_In_Table_List"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Summary View List Widget [MDMF-TC-9900]">
+        <parameter name="TC_ID" value="MDMF-TC-9900"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verify_Summary_View_List_Widget"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify User Can Select The Field Value Inside Default Custom Color [MDMF-TC-10539/MDMF-TC-10548/MDMF-TC-10538/QA-TC-8805/QA-TC-8812]">
+        <parameter name="TC_ID" value="MDMF-TC-10539"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verify_User_Can_Select_The_Field_Value_Inside_Default_Custom_Color"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Workflow Reference Property [MDMF-TC-10435/TC-12638]">
+        <parameter name="TC_ID" value="MDMF-TC-10435"/>
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verify_Workflow_Reference_Property"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify UDR Rule Configuration[QAA-TC-817/TC-13815/TC-14416/TC-13665/TC-13810]">
+        <parameter name="TC_ID" value="QAA-TC-817"/>
+        <classes>
+            <class name="Test.UserDefinedRuleTestcases">
+                <methods>
+                    <include name="verifyUDRRuleConfiguration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify role assignment for display data and manage data for New Role [MDMF-CY-125][MDMF-TC-10418][QAA-TC-14088/TC-14091]">
+        <parameter name="TC_ID" value="MDMF-TC-10418"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRoleAssignmentForDisplayDataAndManageDataForNewRole"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Create or update child record using Daxe and verify date created and modified are coming correctly for Transformation daxe for child Creation flow[MDMF-TC-10382]">
+        <parameter name="TC_ID" value="MDMF-TC-10382"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="createOrUpdateChildRecordUsingDaxeAndVerifyDateCreatedAndModifiedAreComingCorrectly"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To Verify the Deletion feature for Data Reference fields[MDMF-TC-11361]">
+        <parameter name="TC_ID" value="MDMF-TC-11361"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDeletionFeatureForDataReferenceFields"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To Verify if user has added the UOM in the Description Generator then UOM should be stored at every step[MDMF-TC-11372]">
+        <parameter name="TC_ID" value="MDMF-TC-11372"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="VerifyIfTheUserHasAddedTheUOMInTheDescriptionGeneratorThenUOMShouldBeStoredAtEveryStep"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Duplicate Rule With Error Configuration[QAA-TC-798/TC-8990/TC-8988/TC-9009/TC-9010/TC-4845]">
+        <parameter name="TC_ID" value="QAA-TC-798"/>
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="verifyDuplicateRuleWithErrorConfiguration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

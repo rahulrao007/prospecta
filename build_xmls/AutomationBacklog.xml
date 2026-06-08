@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Automation Backlog TestCases" verbose="10" parallel="tests"
+       thread-count="3" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify Email Templates Scenario[QAA-TC-8660/TC-8661/TC-8662/TC-8663/TC-8664/TC-8673/TC-8674/TC-4468/TC-4469/TC-4470/TC-4493/TC-4826/TC-6147/TC-6150/TC-8582]">
+        <parameter name="TC_ID" value="QAA-TC-8660"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyEmailTemplateScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify_User_Able_To_Set_Value_In_Fields_Scale_From_Scale_To_And_Scale_Step_Size [QAA-TC-654/TC-656]">
+        <parameter name="TC_ID" value="QAA-TC-654" />
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verify_User_Able_To_Set_Value_In_Fields_Scale_From_Scale_To_And_Scale_Step_Size" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify_That_Add_To_Home_Page_Will_Only_Be_Visible_For_User_Who_Has_Created_The_Dashboard [QAA-TC-11431/TC-11425]">
+        <parameter name="TC_ID" value="QAA-TC-11431" />
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verify_That_Add_To_Home_Page_Will_Only_Be_Visible_For_User_Who_Has_Created_The_Dashboard" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That On Job Completion If Some Combinations Failed To Download Send Notification[QAA-TC-14110]">
+        <parameter name="TC_ID" value="QAA-TC-14110"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verify_That_On_Job_Completion_If_Some_Combinations_Failed_To_Download_Send_Notification"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Fields In A Grid Can Be Marked As Mandatory [QAA-TC-12506/TC-12502/TC-12503/TC-12504/TC-12505/TC-12507/TC-13506/TC-12510/TC-12511/TC-12518/12519/TC-13521/TC-13523/TC-13530/TC-10403/TC-10420/TC-12515/12585/TC-12542/TC-12640/TC-13528/TC-13529]">
+        <parameter name="TC_ID" value="QAA-TC-12506"/>
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verify_Fields_In_A_Grid_Can_Be_Marked_As_Mandatory"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify validation for creating a new flow with character limitations [QAA-TC-15618/TC-15617/TC-15621]">
+        <parameter name="TC_ID" value="QAA-TC-15618"/>
+        <classes>
+            <class name="Test.FlowCheck">
+                <methods>
+                    <include name="verifyValidationOfNewFlowCreationWithCharacterLimitations"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify User Able To Configure Header To Hierarchy Dependency And Same Reflect On Transaction Page [TC-15680/15681/15678]">
+        <parameter name="TC_ID" value="QAA-TC-15680" />
+        <classes>
+            <class name="Test.DefaultAndRestricationsTestcases">
+                <methods>
+                    <include name="verify_User_Able_To_Configure_Header_To_Hierarchy_Dependency_And_Same_Reflect_On_Transaction_Page" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify User Able To Configure Hierarchy To Header Dependency And Same Reflect On Transaction Page[QAA-TC-15689/TC-5037]">
+        <parameter name="TC_ID" value="QAA-TC-15689" />
+        <classes>
+            <class name="Test.DefaultAndRestricationsTestcases">
+                <methods>
+                    <include name="verify_User_Able_To_Configure_Hierarchy_To_Header_Dependency_And_Same_Reflect_On_Transaction_Page" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify User Able To Configure Hierarchy To Grid Dependency And Same Reflect On Transaction Page[QAA-TC-15690]">
+        <parameter name="TC_ID" value="QAA-TC-15690" />
+        <classes>
+            <class name="Test.DefaultAndRestricationsTestcases">
+                <methods>
+                    <include name="verify_User_Able_To_Configure_Hierarchy_To_Grid_Dependency_And_Same_Reflect_On_Transaction_Page" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify User Able To Configure Hierarchy To Hierarchy Dependency And Same Reflect On Transaction Page[QAA-TC-15682]">
+        <parameter name="TC_ID" value="QAA-TC-15682" />
+        <classes>
+            <class name="Test.DefaultAndRestricationsTestcases">
+                <methods>
+                    <include name="verify_User_Able_To_Configure_Hierarchy_To_Hierarchy_Dependency_And_Same_Reflect_On_Transaction_Page" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify The User Can Assign Only One DAXE Rule[QAA-TC-13658/QAA-TC-13659]">
+        <parameter name="TC_ID" value="QAA-TC-13659"/>
+        <classes>
+            <class name="Test.FlowCheck">
+                <methods>
+                    <include name="verify_The_User_Can_Assign_Only_One_DAXE_Rule"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Attachments [Attachment field]- To Verify user is able to select dropdown type field using inline field dropdown [TC-1170/TC-1177/TC-1179/TC-1182/TC-1188/TC-4124/TC-4125/TC-10464/TC-1178/TC-1171/TC-1169/TC-1190/TC-1192/TC-12717]">
+        <parameter name="TC_ID" value="QAA-TC-1170"/>
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verify_User_Is_Able_To_Select_Dropdown_Type_Field_Using_Inline_Field_Dropdown"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="MDMF-5442 Verify Authentication Language Translation [TC-13565/TC-13566/TC-13561]">
+        <parameter name="TC_ID" value="QAA-TC-13565" />
+        <classes>
+            <class name="Test.LanguageTranslationTestcases">
+                <methods>
+                    <include name="verifyStaticContentInTheSigninOrSignupPageIsTranslatedOnSelectingAnyLanguage" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify column details displayed in task folders [QAA-TC-26/TC-15697]">
+        <parameter name="TC_ID" value="QAA-TC-26"/>
+        <classes>
+            <class name="Test.HomePageTestcases">
+                <methods>
+                    <include name="verify_Column_Details_Displayed_In_Task_Folders"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Lookup Rule Configuration [QAA-TC-807/TC-14170/TC-13811]">
+        <parameter name="TC_ID" value="QAA-TC-807"/>
+        <classes>
+            <class name="Test.LookUpRuleTestCases">
+                <methods>
+                    <include name="verifyLookupRuleConfiguration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify_That_The_User_Should_Be_Able_To_View_The_Relationship_Between_Parent_And_Child_Option [QAA-TC-13499/TC-13490/TC-13489/TC-13492/TC-13491/TC-13493/TC-13540/TC-13504/TC-13494/TC-13497]">
+        <parameter name="TC_ID" value="QAA-TC-13499" />
+        <classes>
+            <class name="Test.DataModelTestCases">
+                <methods>
+                    <include name="verify_That_The_User_Should_Be_Able_To_View_The_Relationship_Between_Parent_And_Child_Option" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To Verify that User is able to set Default filter in Metric Widgets using Data Quality Fields[QAA-TC-8717/TC-8801]">
+        <parameter name="TC_ID" value="QAA-TC-8717"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyThatUserIsAbleToSetDefaultFilterInMetricWidgetsUsingDataQualityFields"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify Transformation daxe for child Creation flow scenario [MDMF-8914][QAA-TC-8682/8684/8685/8686/8687/8689/8692/8696/8697/8698]">
+        <parameter name="TC_ID" value="QAA-TC-8682"/>
+        <classes>
+            <class name="Test.FlowCheck">
+                <methods>
+                    <include name="verifyAutomation_Testing_DNDFlowFormVerificationScenarios"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Users Will Be Able To Add Dynamic Data To The Email Body By Using Forward Slash [QAA-TC-8665/QAA-TC-8676]">
+        <parameter name="TC_ID" value="QAA-TC-8665" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verify_Users_Will_Be_Able_To_Add_Dynamic_Data_To_The_Email_Body_By_Using_Forward_Slash" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Creation/Deletion of New Role[MDMF-884][QAA-TC-12758/TC-13338/TC-13346/TC-13347/TC-13472/TC-4839]">
+        <parameter name="TC_ID" value="QAA-TC-13472"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyNewRoleCreationDeletionInRolesAndPermissions"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="MDMF-5442 Verify Authentication Language Translation [TC-13558/TC-13559/TC-13560/TC-13563/TC-13564]">
+        <parameter name="TC_ID" value="QAA-TC-13558" />
+        <classes>
+            <class name="Test.LanguageTranslationTestcases">
+                <methods>
+                    <include name="verifyDefaultLanguageInSignupOrSigninPage" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify user able to add text type field, field properties side sheet gets opened over data set properties side sheet [QAA-TC-12682/TC-12685/TC-12686/TC-12687/TC-12688/TC-12693/TC-12696/TC-12698/TC-12705/TC-10585]">
+        <parameter name="TC_ID" value="QAA-TC-12682"/>
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verifyUserAbleToAddTextTypeFieldFieldPropertiesSideSheetGetsOpenedOverDatasetPropertiesSideSheet"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify User Able To Add New Tags In Label Option While Creating Form [TC-10366/TC-12516/TC-12547]">
+        <parameter name="TC_ID" value="QAA-TC-10366" />
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verify_User_Able_To_Add_New_Tags_In_Label_Option_While_Creating_Form" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify User Able To Set Section State To Editable [TC-10380/10381/10383/10385/10386/10388/10393/12522/12523/12525/TC-12527/TC-12528/TC-12530/TC-12531/TC-12535/TC-12539/TC-12540/TC-12541/TC-12543/TC-12544/TC-12545/TC-12548/TC-13576/12599]">
+        <parameter name="TC_ID" value="QAA-TC-10380" />
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verify_User_Able_To_Set_Section_State_To_Editable" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify User Able To Filter Form Based On Created By User [TC-10409/10410/10412]">
+        <parameter name="TC_ID" value="QAA-TC-10409" />
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verify_User_Able_To_Filter_Form_Based_On_Created_By_User" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That User Should Be Able To Add Rows To Invite List [TC-12468/12469/12470/12475/12556/TC-12484/TC-12485/TC-12486/TC-12491/TC-12603/TC-12606/TC-12609/TC-12611/TC-12608/TC-1118]">
+        <parameter name="TC_ID" value="QAA-TC-12468"/>
+        <classes>
+            <class name="Test.inviteUserAndPartnerTestCases">
+                <methods>
+                    <include name="verify_That_User_Should_Be_Able_To_Add_Rows_To_Invite_List"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verifyIfStaticValuesAreBeingTranslatedIntoUserSelectedLanguageFromUserProfileSection[QAA-TC-12753/MDMF-TC-10450/12754/12755/12756/12757]">
+        <parameter name="TC_ID" value="QAA-TC-12753"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyIfStaticValuesAreBeingTranslatedIntoUserSelectedLanguageFromUserProfileSection"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Duplicate Rule For Fields With Fuzzy Match Criteria[QAA-TC-13083/13462/13087/13459/13456/13457/13448]">
+        <parameter name="TC_ID" value="QAA-TC-13083"/>
+        <classes>
+            <class name="Test.DIW_Duplicate_Rule">
+                <methods>
+                    <include name="Duplicate_Rule_For_Fields_With_Fuzzy_Match_Criteria"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Duplicate Rule For Fields With Exact Match Criteria[QAA-TC-13084]">
+        <parameter name="TC_ID" value="QAA-TC-13084"/>
+        <classes>
+            <class name="Test.DIW_Duplicate_Rule">
+                <methods>
+                    <include name="Duplicate_Rule_For_Fields_With_Exact_Match_Criteria"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify the user should be able to schedule the DIW schema[QAA-TC-13640/TC-13641/TC-13642/TC-13648/TC-13649/TC-13650/TC-13651/TC-13652/TC-13653/TC-14387/TC-13458/TC-13455/TC-13454/TC-13453/TC-13195/TC-13194/TC-13623]">
+        <parameter name="TC_ID" value="QAA-TC-13640"/>
+        <classes>
+            <class name="Test.DIW_Duplicate_Rule">
+                <methods>
+                    <include name="verifyTheUserShouldBeAbleToScheduleTheDIWSchema"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify that user is able to allow organization settings to be defined that allow the team members to be added based on using a Username that is not the email address [QAA-TC-13932/TC-13941]">
+        <parameter name="TC_ID" value="QAA-TC-13932"/>
+        <classes>
+            <class name="Test.OrganisationDataManagementTestCases">
+                <methods>
+                    <include name="verify_User_Able_To_Allow_Organization_Settings_To__Be_Defined__Using_Username_That_Is_Not_The_Email_Address"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

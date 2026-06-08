@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="High Level Automation Suite Regression 6" verbose="10" parallel="tests"
+       thread-count="4" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify That In INBOX Folder RecordId Other Data And Functionality Should Be Working Fine [QAA-TC-2]">
+        <parameter name="TC_ID" value="QAA-TC-2"/>
+        <classes>
+            <class name="Test.HomePageTestcases">
+                <methods>
+                    <include name="verifyThatInINBOXFolderRecordIdOtherDataAndFunctionalityShouldBeWorkingFine"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify that user able to onboard automated Partners [QAA-TC-517]">
+        <parameter name="TC_ID" value="QAA-TC-517"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyUserAbleToOnboardAutomatedPartners"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Delta Sync Sync now Functionality [QAA-TC-568]">
+        <parameter name="TC_ID" value="QAA-TC-568"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDeltaSyncSyncNowFunctionality" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Dependency Rule Change Scenario [QAA-TC-431]">
+        <parameter name="TC_ID" value="QAA-TC-431"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDependencyRuleChangeScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify User Define Rule [QAA-TC-475]">
+        <parameter name="TC_ID" value="QAA-TC-475"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyUserDefineRule"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Allow Update Exactly One [QAA-TC-785]">
+        <parameter name="TC_ID" value="QAA-TC-785"/>
+        <classes>
+            <class name="Test.AllowExtensionOrUpdatesExactlyOneTestCases">
+                <methods>
+                    <include name="allowUpdateExactlyOne"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Allow Extension Exactly One [QAA-TC-786]">
+        <parameter name="TC_ID" value="QAA-TC-786"/>
+        <classes>
+            <class name="Test.AllowExtensionOrUpdatesExactlyOneTestCases">
+                <methods>
+                    <include name="allowExtensionExactlyOne"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Rejection With Parallel Steps [QAA-TC-571]">
+        <parameter name="TC_ID" value="QAA-TC-571"/>
+        <classes>
+            <class name="Test.RejectionWithParallelSteps">
+                <methods>
+                    <include name="verifyRejectionWithParallelStepsTc571"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Rejection With Parallel Steps [QAA-TC-572]">
+        <parameter name="TC_ID" value="QAA-TC-572"/>
+        <classes>
+            <class name="Test.RejectionWithParallelSteps">
+                <methods>
+                    <include name="verifyRejectionWithParallelStepsTc572"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Delta Sync Schedule Functionality [QAA-TC-569/TC-8075/TC-8047/TC-8054/TC-8057/TC-8078/TC-8088]">
+        <parameter name="TC_ID" value="QAA-TC-569"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDeltaSyncScheduleFunctionality" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Rejection With Parallel Steps [QAA-TC-573]">
+        <parameter name="TC_ID" value="QAA-TC-573"/>
+        <classes>
+            <class name="Test.RejectionWithParallelSteps">
+                <methods>
+                    <include name="verifyRejectionWithParallelStepsTc573"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Process Log In Bar Stacked Bar Global Filter And Metric Widget [QAA-TC-775]">
+        <parameter name="TC_ID" value="QAA-TC-775"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyProcessLogInBarStackedBarGlobalFilterAndMetricWidget"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Allow Extend Update Exactly One [QAA-TC-563]">
+        <parameter name="TC_ID" value="QAA-TC-563"/>
+        <classes>
+            <class name="Test.AllowExtensionOrUpdatesExactlyOneTestCases">
+                <methods>
+                    <include name="allowExtendUpdateExactlyOne"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+<!--    commenting it since its creating new tenants which is consuming spaces-->
+<!--    <test name="New Tenant Onboarding [QAA-TC-800]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-800"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.NewTenantOnboardTestCases">-->
+<!--                <methods>-->
+<!--                    <include name="new_Tenant_OnBoard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+    <test name="Verify Filters Are Working When Importing Records Through Delta Sync [QAA-TC-570/TC-8051/TC-8061/TC-8062/TC-8063/TC-8076]">
+        <parameter name="TC_ID" value="QAA-TC-570"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyFiltersAreWorkingWhenImportingRecordsThroughDeltaSync" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Default Dependency for Classes [QAA-TC-15717]">
+        <parameter name="TC_ID" value="QAA-TC-15717"/>
+        <classes>
+            <class name="Test.DefaultClassDependencyTestCases">
+                <methods>
+                    <include name="check_default_class_dependency_web"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Classes is only visible on that dataset not on other Dataset [QAA-TC-9318]">
+        <parameter name="TC_ID" value="QAA-TC-9318" />
+        <classes>
+            <class name="Test.ClassVerificationOnDatasetsTestCases">
+                <methods>
+                    <include name="verifyClassOnApplicableDatasetFormsTestCases" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify Grid Export Functionality [QAA-TC-15718]">
+        <parameter name="TC_ID" value="QAA-TC-15718"/>
+        <classes>
+            <class name="Test.OrganisationDataManagementTestCases">
+                <methods>
+                    <include name="verifyGridExportFunctionality" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To Verify user is not allowed to save the form more than 30 characters [QAA-TC-15719]">
+        <parameter name="TC_ID" value="QAA-TC-15719" />
+        <classes>
+            <class name="Test.FormSectionTestCases">
+                <methods>
+                    <include name="check_form_name_length"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify SAP Number with filter on Delta Sync [QAA-TC-15720]">
+        <parameter name="TC_ID" value="QAA-TC-15720" />
+        <classes>
+            <class name="Test.OrganisationDataManagementTestCases">
+                <methods>
+                    <include name="verify_delta_sync_with_filter"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Chat Channel Functionality [QAA-TC-15722]">
+        <parameter name="TC_ID" value="QAA-TC-15722"/>
+        <classes>
+            <class name="Test.ChatChannelFunctionalityTestCases">
+                <methods>
+                    <include name="verify_chat_functionality_on_transaction_screen"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Dataset Validation Functionality on Grid Names [QAA-TC-15733]">
+        <parameter name="TC_ID" value="QAA-TC-15733"/>
+        <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verify_grid_name_validation_for_special_character"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="High Level Automation Suite Regression 2" verbose="10" parallel="tests"
+	   thread-count="4" allow-return-values="true">
+	<listeners>
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener class-name="org.uncommons.reportng.JUnitXMLReporter" />
+	</listeners>
+	<parameter name="env" value="QAR" />
+
+	<test name="Verify that if the record is rejected by selecting a step it's moving to the selected  Requestor step. [QAA-TC-473]">
+		<parameter name="TC_ID" value="QAA-TC-473"/>
+		<classes>
+			<class name="Test.HighLevelTestcases">
+				<methods>
+					<include name="verifyThatIfTheRecordIsRejectedBySelectingAStepItsMovingToTheSelectedRequestorStepWorkFlow4" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify that the user approves the record using user-id 'ashish.verma@prospecta.com' the record will directly move to the approver step Workflow_4 [QAA-TC-474]">
+		<parameter name="TC_ID" value="QAA-TC-474"/>
+		<classes>
+			<class name="Test.HighLevelTestcases">
+				<methods>
+					<include name="verifyThatTheUserApprovesTheRecordUsingSpecificUserIdTheRecordWillDirectlyMoveToTheApproverStepWorkFlow4" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify The User Is Able To Delete The Saved Filter [MDMF-TC-6217]">
+		<parameter name="TC_ID" value="MDMF-TC-6217"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyTheUserIsAbleToDeleteTheSavedFilter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify User Can Search Using Special Characters In Manufacturer Part Number Filter Field [QAA-TC-90]">
+		<parameter name="TC_ID" value="QAA-TC-90"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyUserCanSearchUsingSpecialCharactersInManufacturerPartNumberFilterField" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify Search Based On MatrialDesc Group Type Industry Sector Base Unit Of Measure In The Column Filter [QAA-TC-34/QAA-TC-35]">
+		<parameter name="TC_ID" value="QAA-TC-34"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifySearchBasedOnMaterialDescGroupTypeIndustrySectorBaseUnitOfMeasureInTheColumnFilter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify User Can Save The Filter Applied On Different Fields Using The Save As Button [MDMF-6211/6212/6213]">
+		<parameter name="TC_ID" value="MDMF-TC-6213"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyUserCanSaveTheFilterAppliedOnDifferentFieldsUsingTheSaveAsButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify User Should Be Able To Reset Filters In Advance Filter Using The Reset Button [MDMF-TC-6204]">
+		<parameter name="TC_ID" value="MDMF-TC-6204"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyUserShouldBeAbleToResetFiltersInAdvanceFilterUsingTheResetButton" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify The Search Should Follow Fuzzy Logic Verify Results And Clear Search [QAA-TC-22/TC-13613]">
+		<parameter name="TC_ID" value="QAA-TC-22"/>
+		<classes>
+			<class name="Test.ListPageWildSearchTestcases">
+				<methods>
+					<include name="verifyTheSearchShouldFollowFuzzyLogicVerifyResultsAndClearSearch" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify That The User Able To Find That If Field Value Is Less Than 5000 Then Record Will Move To Reviewer 1 Step Workflow_4 [QAA-TC-470]">
+		<parameter name="TC_ID" value="QAA-TC-470"/>
+		<classes>
+			<class name="Test.HighLevelTestcases">
+				<methods>
+					<include name="verifyThatTheUserAbleToFindThatIfFieldValueIsLessThan5000ThenRecordWillMoveToReviewer1StepWorkflow4" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify User Can Apply The Column Filter And Advanced Filter At A Time And Club The Searches [QAA-TC-37/TC-5664]">
+		<parameter name="TC_ID" value="QAA-TC-37"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyUserCanApplyTheColumnFilterAndAdvancedFilterAtATimeAndClubTheSearches" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify Search Created Modified On Date In The Column Filter [QAA-TC-1/TC-33]">
+		<parameter name="TC_ID" value="QAA-TC-1"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifySearchCreatedModifiedOnDateInTheColumnFilter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify Column Sort Functionality Should Work As Expected On The List Page For Fields [QAA-TC-38/TC-13615]">
+		<parameter name="TC_ID" value="QAA-TC-38"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyColumnSortFunctionalityShouldWorkAsExpectedOnTheListPageForFields" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify User Can Apply Multiple Filters For Multiple Fields In Advance Filter Search [QAA-TC-36/TC-8605]">
+		<parameter name="TC_ID" value="QAA-TC-36"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyUserCanApplyMultipleFiltersForMultipleFieldsInAdvanceFilterSearch" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify The Pagination Show Count Should Be Working Fine After Applying Filters [QAA-TC-39]">
+		<parameter name="TC_ID" value="QAA-TC-39"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyThePaginationShowCountShouldBeWorkingFineAfterApplyingFilters" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify The User Should Be Able To Club The Text Search With Other List Page Filter [QAA-TC-24]">
+		<parameter name="TC_ID" value="QAA-TC-24"/>
+		<classes>
+			<class name="Test.ListPageWildSearchTestcases">
+				<methods>
+					<include name="verifyTheUserShouldBeAbleToClubTheTextSearchWithOtherListPageFilter" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify While Clearing The Text Search It Should Not Impact Any Applied Filters [MDMF-TC-5505][QAA-TC-13612]">
+		<parameter name="TC_ID" value="MDMF-TC-5505"/>
+		<classes>
+			<class name="Test.ListPageWildSearchTestcases">
+				<methods>
+					<include name="verifyWhileClearingTheTextSearchItShouldNotImpactAnyAppliedFilters" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify User Should Be Able To Apply The Filters Using And IsNot Conditions [MDMF-TC-6201][QAA-TC-12647]">
+		<parameter name="TC_ID" value="MDMF-TC-6201"/>
+		<classes>
+			<class name="Test.ListPageSearchTestcases">
+				<methods>
+					<include name="verifyUserShouldBeAbleToApplyTheFiltersUsingAndIsNotConditions" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify The Pagination On List Page Should Work As Expected [MDMF-TC-1707][QAA-TC-715/TC-1881]">
+		<parameter name="TC_ID" value="MDMF-TC-1707"/>
+		<classes>
+			<class name="Test.ListViewTestcases">
+				<methods>
+					<include name="verifyThePaginationOnListPageShouldWorkAsExpected" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify The User Should Be Able To Add A New View For The List Page [QAA-TC-233/MDMF-TC-1672/MDMF-TC-1673]">
+		<parameter name="TC_ID" value="QAA-TC-233"/>
+		<classes>
+			<class name="Test.ListViewTestcases">
+				<methods>
+					<include name="verifyTheUserShouldBeAbleToAddANewViewForTheListPage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify User Should Be Able To Create View Using Setting Icon In The List Page [MDMF-TC-1696]">
+		<parameter name="TC_ID" value="MDMF-TC-1696"/>
+		<classes>
+			<class name="Test.ListViewTestcases">
+				<methods>
+					<include name="verifyUserShouldBeAbleToCreateViewUsingSettingIconInTheListPage" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify The User Should Be Able To Delete The Added View [MDMF-TC-1697/QAA-TC-234]">
+		<parameter name="TC_ID" value="QAA-TC-234"/>
+		<classes>
+			<class name="Test.ListViewTestcases">
+				<methods>
+					<include name="verifyTheUserShouldBeAbleToDeleteTheAddedView" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="To verify Description Rule [QAA-TC-554/TC-551]">
+		<parameter name="TC_ID" value="QAA-TC-554"/>
+		<classes>
+			<class name="Test.DescriptionRuleTestcases">
+				<methods>
+					<include name="toVerifyDescriptionRuleWithDependency" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify Cross Dataset Rule (Within Dataset) [QAA-TC-415]">
+		<parameter name="TC_ID" value="QAA-TC-415"/>
+		<classes>
+			<class name="Test.CrossDataSetRuleTestCases">
+				<methods>
+					<include name="verifyCrossDataSetRuleWithinDataSet" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Description rule with Integration for Creation And Change [QAA-TC-560]">
+		<parameter name="TC_ID" value="QAA-TC-560"/>
+		<classes>
+			<class name="Test.DescriptionRuleTestcases">
+				<methods>
+					<include name="verifyDescriptionRuleWithIntegration" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify Transformation Rule With Calculation Value [QAA-391]">
+		<parameter name="TC_ID" value="QAA-TC-391"/>
+		<classes>
+			<class name="Test.TransformationRuleTestcases">
+				<methods>
+					<include name="verifyTheTransformationRuleOfTypeCalculationOnTransactionPage"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Create multiple classes and verify at all steps [QAA-TC-557]/TC-13536/TC-13537/TC-14244]">
+		<parameter name="TC_ID" value="QAA-TC-557"/>
+		<classes>
+			<class name="Test.MultipleClassesTestCases">
+				<methods>
+					<include name="multipleClass" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="To verify Description generator manually [QAA-TC-558]">
+		<parameter name="TC_ID" value="QAA-TC-558"/>
+		<classes>
+			<class name="Test.DescriptionRuleTestcases">
+				<methods>
+					<include name="verifyInCaseOfDescriptionGeneratorNotActiveUserAbleToEnterShortAndLongDescriptionManually" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="To Verify Table download in workflow, module, process log [QAA-539][QAA-TC-816/TC-11433]">
+		<parameter name="TC_ID" value="QAA-TC-816" />
+		<classes>
+			<class name="Test.DiwAndDashboardsTestcases">
+				<methods>
+					<include name="verifyTableDownloadInWorkflowModuleProcessLog" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="To verify defaults and restriction in forms [QAA-535][QAA-TC-795/TC-13672/TC-13673]">
+		<parameter name="TC_ID" value="QAA-TC-795"/>
+		<classes>
+			<class name="Test.DefaultAndRestricationsTestcases">
+				<methods>
+					<include name="verifyDefaultsAndRestrictionInForms"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+</suite>

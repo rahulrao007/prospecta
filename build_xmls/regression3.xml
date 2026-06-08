@@ -1,0 +1,451 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="High Level Automation Suite Regression 3" verbose="10" parallel="tests"
+       thread-count="3" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify Transformation Rule With Constant Value [QAA-TC-419/TC-15662]">
+        <parameter name="TC_ID" value="QAA-TC-419"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTheTransformationRuleOfTypeConstantValueOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Creation With Multiple Hierarchy [QAA-TC-456]">
+        <parameter name="TC_ID" value="QAA-TC-456"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordCreationWithMultipleHierarchy"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Creation With Single Hierarchy [QAA-TC-450]">
+        <parameter name="TC_ID" value="QAA-TC-450"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordCreationWithSingleHierarchy"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Extend To Multiple Hierarchies At Requestor In Case Of Change Scenario [QAA-TC-514]">
+        <parameter name="TC_ID" value="QAA-TC-514"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordExtendToMultipleHierarchiesAtRequestorInCaseOfChangeScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify pie chart and bar chart [QAA-TC-702/TC-703]">
+        <parameter name="TC_ID" value="QAA-TC-702"/>
+        <classes>
+            <class name="Test.WorkflowDashboardTestCases">
+                <methods>
+                    <include name="verifyPieCharts"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Extend Functionality To Add Hierarchy At Initiator Level [QAA-TC-471]">
+        <parameter name="TC_ID" value="QAA-TC-471"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyExtendFunctionalityToAddHierarchyAtInitiatorLevel"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Change With Single Hierarchy [QAA-TC-484]">
+        <parameter name="TC_ID" value="QAA-TC-484"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordChangeWithSingleHierarchy"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Extend To New Hierarchies At Requestor In Case Of Change Scenario [QAA-TC-511]">
+		<parameter name="TC_ID" value="QAA-TC-511"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordExtendToNewHierarchiesAtRequestorInCaseOfChangeScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Save As Draft Functionality In Case Of Change [QAA-TC-487]">
+        <parameter name="TC_ID" value="QAA-TC-487"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifySaveAsDraftFunctionalityInCaseOfChange"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verifying Record Creation Flow With Reauthentication [QAA-TC-769][QAA-TC-457]">
+        <parameter name="TC_ID" value="QAA-TC-457"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyingRecordCreationFlowWithReauthentication"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Duplicate Rule with Rejection for Platform object [QAA-TC-518/15701]">
+        <parameter name="TC_ID" value="QAA-TC-518"/>
+        <classes>
+            <class name="Test.DuplicateRuleWithRejectionTestCases">
+                <methods>
+                    <include name="verifyDuplicateRuleWithRejectionForPlatformObject"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That Exact Match Fuzzy Duplicacy Is Working [QAA-TC-476]">
+        <parameter name="TC_ID" value="QAA-TC-476"/>
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="verifyThatExactMatchFuzzyDuplicacyIsWorking"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Cross Dataset Rule For Material To Hers Creation and Change [QAA-TC-519/13531/13532/13533]">
+        <parameter name="TC_ID" value="QAA-TC-519"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyCrossDatasetRuleForMaterialToHersChange"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Email Notification In Rejection [QAA-395] [QAA-TC-613][QAA-TC-619]">
+        <parameter name="TC_ID" value="QAA-TC-619"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyEmailNotificationInRejection"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Quality Matrix Creation [QAA-TC-579/TC-10416/TC-10417/TC-12598/TC-12597/TC-4842]">
+        <parameter name="TC_ID" value="QAA-TC-579"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataQualityMatrixCreation"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With Concatenation Value [QAA-378] [QAA-TC-426]">
+        <parameter name="TC_ID" value="QAA-TC-426"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTransformationRuleOfTypeConcatenationWithSeparationValueOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+        <test name="Verify The DIW Dataset Type In Metric Widget [QAA-TC-624/TC-638/TC-640/TC-641]">
+            <parameter name="TC_ID" value="QAA-TC-624"/>
+            <classes>
+                <class name="Test.DiwAndDashboardsTestcases">
+                    <methods>
+                        <include name="verifyTheDIWDatasetTypeInMetricWidget"/>
+                    </methods>
+                </class>
+            </classes>
+        </test>
+    <test name="Transformation With Child Module [QAA-TC-736]">
+        <parameter name="TC_ID" value="QAA-TC-736"/>
+        <classes>
+            <class name="Test.DaxeTransformationWithChildDatasetTestCases">
+                <methods>
+                    <include name="transformationWithChildModule"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Stack bar chart [QAA-TC-701]">
+        <parameter name="TC_ID" value="QAA-TC-701"/>
+        <classes>
+            <class name="Test.WorkflowDashboardTestCases">
+                <methods>
+                    <include name="verifyStackBaarChartTestCase"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Process Log[QAA-TC-710]">
+        <parameter name="TC_ID" value="QAA-TC-710"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyProcessLog"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Report Type As Time Spent For Within Time Limit [QAA-TC-614]">
+        <parameter name="TC_ID" value="QAA-TC-614"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyReportTypeAsTimeSpentForWithinTimeLimit"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Report Type As Time Spent For Exceed Time Limit [QAA-TC-615]">
+        <parameter name="TC_ID" value="QAA-TC-615"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyReportTypeAsTimeSpentForExceedTimeLimit"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Report Type As SLA For Within Time Limit [QAA-TC-623]">
+        <parameter name="TC_ID" value="QAA-TC-623"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyReportTypeAsSLAForWithinTimeLimit"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Report Type As SLA For Exceed Time Limit [QAA-TC-637]">
+        <parameter name="TC_ID" value="QAA-TC-637"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyReportTypeAsSLAForExceedTimeLimit"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!--QAA-448-->  <!--Commented because RG said no need to run (Too much dashboards creating so)-->
+    <!-- Uncommented as this is covered in Automation Backlog cases -->
+        <test name="Verify That User Should Be Able To Create Filter Widget In USER INFORMATION DATASET In Dashboard [QAA-TC-616]">
+        <parameter name="TC_ID" value="QAA-TC-616"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verify_That_User_Should_Be_Able_To_Create_Filter_Widget_In_USER_INFORMATION_DATASET_In_Dashboard"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+<!-- Uncommented as this is covered in Automation Backlog cases -->
+    <test name="verify That User Should Be Able To Create Metric Widget In USER INFORMATION DATASET In Dashboard [QAA-TC-617/TC-8693]">
+        <parameter name="TC_ID" value="QAA-TC-617"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verify_That_User_Should_Be_Able_To_Create_Metric_Widget_In_USER_INFORMATION_DATASET_In_Dashboard"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+<!--    <test name="verify That User Should Be Able To Create Table Widget In USER INFORMATION DATASET In Dashboard[QAA-TC-618]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-618"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.DiwAndDashboardsTestcases">-->
+<!--                <methods>-->
+<!--                    <include-->
+<!--                            name="verify_That_User_Should_Be_Able_To_Create_Table_Widget_In_USER_INFORMATION_DATASET_In_Dashboard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="verify That User Should Be Able To Create Bar Pie Chart Widget In USER INFORMATION DATASET In Dashboard [QAA-TC-620]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-620"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.DiwAndDashboardsTestcases">-->
+<!--                <methods>-->
+<!--                    <include-->
+<!--                            name="verify_That_User_Should_Be_Able_To_Create_Bar_Pie_Chart_Widget_In_USER_INFORMATION_DATASET_In_Dashboard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+    <!--    //Uncommented as this is covered in Automation Backlog cases -->
+    <test name="verify That User Should Be Able To Create STACKED BAR Widget In USER INFORMATION DATASET In Dashboard[QAA-TC-621/TC-8695]">
+        <parameter name="TC_ID" value="QAA-TC-621"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include
+                            name="verify_That_User_Should_Be_Able_To_Create_STACKED_BAR_Widget_In_USER_INFORMATION_DATASET_In_Dashboard"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+<!--    <test name="verify For Add Collaborator In User Information Dashboard [QAA-TC-705]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-705"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.DiwAndDashboardsTestcases">-->
+<!--                <methods>-->
+<!--                    <include-->
+<!--                            name="verify_For_Add_Collaborator_In_User_Information_Dashboard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="verify That User Should Be Able To Create Filter Without Default Filter Widget In USER INFORMATION DATASET In Dashboard[QAA-TC-731]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-731"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.DiwAndDashboardsTestcases">-->
+<!--                <methods>-->
+<!--                    <include-->
+<!--                            name="verify_That_User_Should_Be_Able_To_Create_Filter_Without_Default_Filter_Widget_In_USER_INFORMATION_DATASET_In_Dashboard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="verify That User Should Be Able To Create Metric Widget Without Default Filter In USER INFORMATION DATASET In Dashboard[QAA-TC-732]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-732"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.DiwAndDashboardsTestcases">-->
+<!--                <methods>-->
+<!--                    <include-->
+<!--                            name="verify_That_User_Should_Be_Able_To_Create_Metric_Widget_Without_Default_Filter_In_USER_INFORMATION_DATASET_In_Dashboard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+    <test name="verify That User Should Be Able To Create Table Widget Without Default Filter In USER INFORMATION DATASET In Dashboard [QAA-TC-733/TC-5558]">
+        <parameter name="TC_ID" value="QAA-TC-733"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include
+                            name="verify_That_User_Should_Be_Able_To_Create_Table_Widget_Without_Default_Filter_In_USER_INFORMATION_DATASET_In_Dashboard"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+<!--    <test name="verify That User Should Be Able To Create Bar Pie Chart Widget Without Default filter In USER INFORMATION DATASET In Dashboard [QAA-TC-734]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-734"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.DiwAndDashboardsTestcases">-->
+<!--                <methods>-->
+<!--                    <include-->
+<!--                            name="verify_That_User_Should_Be_Able_To_Create_Bar_Pie_Chart_Widget_Without_Default_filter_In_USER_INFORMATION_DATASET_In_Dashboard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+<!--    <test name="verify That User Should Be Able To Create STACKED BAR Widget Without Default Filter In USER INFORMATION DATASET In Dashboard[QAA-TC-735]">-->
+<!--        <parameter name="TC_ID" value="QAA-TC-735"/>-->
+<!--        <classes>-->
+<!--            <class name="Test.DiwAndDashboardsTestcases">-->
+<!--                <methods>-->
+<!--                    <include-->
+<!--                            name="verify_That_User_Should_Be_Able_To_Create_STACKED_BAR_Widget_Without_Default_Filter_In_USER_INFORMATION_DATASET_In_Dashboard"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+
+	<test name=" QAA-500 Activation and deactivation [QAA-TC-767]">
+        <parameter name="TC_ID" value="QAA-TC-767" />
+		<classes>
+			<class name="Test.ActivateDeactivateTestCases">
+				<methods>
+					<include name="activateDeactivationVerify" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="QAA-506 New implementation in Email WIH [QAA-TC-770]">
+		<parameter name="TC_ID" value="QAA-TC-770" />
+        <classes>
+            <class name="Test.EmailNotificationTestcase">
+                <methods>
+                    <include name="verifyEmailNotification"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+	<test name="Verify Table widget [QAA-TC-704]">
+        <parameter name="TC_ID" value="QAA-TC-704"/>
+        <classes>
+            <class name="Test.WorkflowDashboardTestCases">
+                <methods>
+                    <include name="verifyTableWidget"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Dataset Roles Permissions Business Rules Flows And Defaults Movement Through Packages [QAA-TC-611/TC-13823/TC-14107/TC-14424/TC-13969]">
+        <parameter name="TC_ID" value="QAA-TC-611"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDatasetRolesPermissionsBusinessRulesFlowsAndDefaultsMovementThroughPackages"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Dataset Roles Permissions Movement Through Packages [QAA-TC-612/TC-14406/TC-14404/TC-14405/TC-14411/TC-14412/TC-13903/TC-13970/TC-13967/TC-13968/TC-13901/TC-14413/TC-14414/TC-14397/TC-13966]">
+        <parameter name="TC_ID" value="QAA-TC-612"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDatasetRolesPermissionsMovementThroughPackages"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+     <test name="Verify Direct Flow Navigation To Business Central [QAA-TC-12445]">
+        <parameter name="TC_ID" value="QAA-TC-12445"/>
+        <classes>
+            <class name="Test.VerifyDirectFlowNavigationToBusinessCentralTestCases">
+                <methods>
+                    <include name="edit_Flow_Diagram_Should_Directly_Open_Same_Project_InBusiness_Central"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify Lookup Reference Configuration [MDMF-TC-6842]">
+        <parameter name="TC_ID" value="MDMF-TC-6842" />
+       <classes>
+            <class name="Test.LookupReferenceConfigurationTestcase">
+                <methods>
+                    <include name="verifyLookupReferenceConfiguration" />
+               </methods> 
+           </class> 
+        </classes>
+  </test>
+
+</suite>

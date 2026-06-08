@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Chat Comment Claim System Error" verbose="10" parallel="tests"
+       thread-count="3" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="verify Claim UnClaim Status[QAA-TC-19/20]">
+        <parameter name="TC_ID" value="QAA-TC-19"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verify_Claim_UnClaim_Status"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verifying Auto claim functionality [QAA-TC-386]">
+        <parameter name="TC_ID" value="QAA-TC-386"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verifyAutoClaimFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verifying Auto Claim Functionality In Case Of Change Scenario [QAA-TC-486/TC-469]">
+        <parameter name="TC_ID" value="QAA-TC-486"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyAutoClaimFunctionalityInCaseOfChangeScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Discuss Chat Functionality [QAA-TC-393]">
+        <parameter name="TC_ID" value="QAA-TC-393"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyingDiscussChatFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify chat functionality in delegate record [QAA-437] [QAA-TC-576]">
+        <parameter name="TC_ID" value="QAA-TC-576"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="chatFunctionalityTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Email Notification In Rejection [QAA-395] [QAA-TC-613][QAA-TC-619]">
+        <parameter name="TC_ID" value="QAA-TC-619"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyEmailNotificationInRejection"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify System Error Count [AT85-159: AT85-TC-30, AT85-TC-50, AT85-TC-51]">
+        <parameter name="TC_ID" value="AT85-TC-30"/>
+        <classes>
+            <class name="Test.SystemErrorVerificationTestCases">
+                <methods>
+                    <include name="verifySystemErrorVerification"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Creation Through MDO Rest Functionality Cross Dataset Module [QAA-455]">
+        <parameter name="TC_ID" value="QAA-455"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verifyRecordCreationThroughMDORestFunctionalityCrossDatasetModule"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Copy Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verifying Copy From Functionality [QAA-TC-417] [QAA-TC-513][QAA-TC-14269]">
+        <parameter name="TC_ID" value="QAA-TC-417"/>
+        <classes>
+            <class name="Test.CopyFromTestcases">
+                <methods>
+                    <include name="verifyingCopyFromFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

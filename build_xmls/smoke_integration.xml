@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="High Level Workflow Automation Testcases" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="verifying Material Master Creation Flow Workflow 1 [QAA-TC-469]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifying_Material_Master_Creation_WorkFlow_1"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verifying Cross Dataset With Auto Extension WorkFlow 3 [QAA-TC-462]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyingCrossDatasetWithAutoExtensionWorkFlow3"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verifying Functional Location Creation Flow 8 [QAA-TC-463]">
+        <classes>
+            <class name="Test.WorkFlowEightTestCases">
+                <methods>
+                    <include name="verifyingFunctionalLocationCreationWorkFlow8"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Creation Process With System Table Changes WorkFlow 11 [QAA-TC-465]">
+        <classes>
+            <class name="Test.Workflow11Testcases">
+                <methods>
+                    <include name="verifyCreationProcessWithSystemTableChanges"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That The User Able To Find That If Field Value Is Less Than 5000 Then Record Will Move To Reviewer 1 Step Workflow_4 [QAA-TC-470]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatTheUserAbleToFindThatIfFieldValueIsLessThan5000ThenRecordWillMoveToReviewer1StepWorkflow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify that if the record is rejected by selecting a step it's moving to the selected  Initiator step. [QAA-TC-472]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatIfTheRecordIsRejectedBySelectingAStepItsMovingToTheSelectedInitiatorStepWorkFlow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify that if the record is rejected by selecting a step it's moving to the selected  Requestor step. [QAA-TC-473]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatIfTheRecordIsRejectedBySelectingAStepItsMovingToTheSelectedRequestorStepWorkFlow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify that the user approves the record using user-id 'ashish.verma@prospecta.com' the record will directly move to the approver step Workflow_4 [QAA-TC-474]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatTheUserApprovesTheRecordUsingSpecificUserIdTheRecordWillDirectlyMoveToTheApproverStepWorkFlow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That The User Able To Find That If Field Value Is Greater Than 5000 Then Record Will Move To Reviewer 2 Step Workflow_4 [QAA-TC-460]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatTheUserAbleToFindThatIfFieldValueIsGreaterThan5000ThenRecordWillMoveToReviewer2StepWorkflow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verifying Record Creation Flow WorkFlow 9 [QAA-TC-506]">
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifying_Record_Creation_Flow_WorkFlow_9"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

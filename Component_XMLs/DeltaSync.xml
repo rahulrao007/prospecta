@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Delta Sync Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify Delta Sync Schedule Functionality [QAA-TC-569]">
+        <parameter name="TC_ID" value="QAA-TC-569"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDeltaSyncScheduleFunctionality" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Delta Sync Sync now Functionality [QAA-TC-568]">
+        <parameter name="TC_ID" value="QAA-TC-568"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDeltaSyncSyncNowFunctionality" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Filters Are Working When Importing Records Through Delta Sync [QAA-TC-570]">
+        <parameter name="TC_ID" value="QAA-TC-570"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyFiltersAreWorkingWhenImportingRecordsThroughDeltaSync" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Data scope Filters Cases [QAA-TC-596]">
+        <parameter name="TC_ID" value="QAA-TC-596"/>
+        <classes>
+            <class name="Test.verifyDatascopeFiltersinDIWTestCases">
+                <methods>
+                    <include name="verifyDataScopeFiltersForHeaderAndHierarchyFields"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

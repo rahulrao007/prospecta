@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Rules Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="To verify Description Rule [QAA-TC-554/ QAA-TC-551] ">
+        <parameter name="TC_ID" value="QAA-TC-554"/>
+        <classes>
+            <class name="Test.DescriptionRuleTestcases">
+                <methods>
+                    <include name="toVerifyDescriptionRuleWithDependency" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With Calculation Value [QAA-391]">
+        <parameter name="TC_ID" value="QAA-TC-391"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTheTransformationRuleOfTypeCalculationOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With Constant Value [QAA-TC-419]">
+        <parameter name="TC_ID" value="QAA-TC-419"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTheTransformationRuleOfTypeConstantValueOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Duplicate Rule with Rejection for Platform object [QAA-TC-518]">
+        <parameter name="TC_ID" value="QAA-TC-518"/>
+        <classes>
+            <class name="Test.DuplicateRuleWithRejectionTestCases">
+                <methods>
+                    <include name="verifyDuplicateRuleWithRejectionForPlatformObject"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That Exact Match Fuzzy Duplicacy Is Working [QAA-TC-476]">
+        <parameter name="TC_ID" value="QAA-TC-476"/>
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="verifyThatExactMatchFuzzyDuplicacyIsWorking"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With Concatenation Value [QAA-TC-426] [QAA-378]">
+        <parameter name="TC_ID" value="QAA-TC-426"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTransformationRuleOfTypeConcatenationWithSeparationValueOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Transformation With Child Module [QAA-TC-736]">
+        <parameter name="TC_ID" value="QAA-TC-736"/>
+        <classes>
+            <class name="Test.DaxeTransformationWithChildDatasetTestCases">
+                <methods>
+                    <include name="transformationWithChildModule"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Validation using Daxe [QAA-TC-540]">
+        <parameter name="TC_ID" value="QAA-TC-540" />
+        <classes>
+            <class name="Test.DaxeValidationTestCases">
+                <methods>
+                    <include name="validationWithDaxe" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Duplicate rule for Platform Object [QAA-TC-512]">
+        <parameter name="TC_ID" value="QAA-TC-512" />
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="verifyDuplicateRuleForPlatformObjectCreateAndEdit" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Duplicate Rule for Warning [QAA-TC-479]">
+        <parameter name="TC_ID" value="QAA-TC-479" />
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="verifyDuplicateRuleForWarningCreateAndEdit" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Description Rule (Multilingual) [QAA-TC-556 ]">
+        <parameter name="TC_ID" value="QAA-TC-556" />
+        <classes>
+            <class name="Test.DescriptionRuleTestcases">
+                <methods>
+                    <include name="toVerifyDescriptionRuleMultilingual" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With remove leading spaces [QAA-TC-423]">
+        <parameter name="TC_ID" value="QAA-TC-423"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include
+                            name="verifyTransformationRuleOfTypeEMPTYSPACEWithRemoveLeadingSpacesOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With add leading zeros [QAA-TC-424]">
+        <parameter name="TC_ID" value="QAA-TC-424"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include
+                            name="verifyTransformationRuleOfTypeZeroWithAddLeadingZeroesOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Daxe execution script with all transformation methods [QAA-TC-442]">
+        <parameter name="TC_ID" value="QAA-TC-442"/>
+        <classes>
+            <class name="Test.DaxeTransformationTestCases">
+                <methods>
+                    <include name="transformationWithDaxe"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify rule description with retrigger daxe And Integration [QAA-497] [QAA-TC-742]">
+        <parameter name="TC_ID" value="QAA-TC-742"/>
+        <classes>
+            <class name="Test.RuleDescVerifyWithRetriggerDaxeAndIntegrationTestCases">
+                <methods>
+                    <include name="ruleDescVerifyWithRetriggerDaxeAndIntegration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Dependency Rule Change Scenario [QAA-TC-431]">
+        <parameter name="TC_ID" value="QAA-TC-431"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDependencyRuleChangeScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify User Define Rule [QAA-TC-475]">
+        <parameter name="TC_ID" value="QAA-TC-475"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyUserDefineRule"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

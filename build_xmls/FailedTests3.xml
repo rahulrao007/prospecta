@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Regression 3 failed tests suite" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <!--Regression 3-->
+    <test name="verify Extend Functionality To Add Hierarchy At Initiator Level [QAA-TC-471]">
+        <parameter name="TC_ID" value="QAA-TC-471"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyExtendFunctionalityToAddHierarchyAtInitiatorLevel"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Duplicate Rule with Rejection for Platform object [QAA-TC-518]">
+        <parameter name="TC_ID" value="QAA-TC-518"/>
+        <classes>
+            <class name="Test.DuplicateRuleWithRejectionTestCases">
+                <methods>
+                    <include name="verifyDuplicateRuleWithRejectionForPlatformObject"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Email Notification In Rejection [QAA-395] [QAA-TC-619]">
+        <parameter name="TC_ID" value="QAA-TC-619"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyEmailNotificationInRejection"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That Exact Match Fuzzy Duplicacy Is Working [QAA-TC-476]">
+        <parameter name="TC_ID" value="QAA-TC-476"/>
+        <classes>
+            <class name="Test.DuplicateRuleTestcases">
+                <methods>
+                    <include name="verifyThatExactMatchFuzzyDuplicacyIsWorking"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify Cross Dataset Rule For Material To Hers Creation and Change [QAA-TC-519]">
+        <parameter name="TC_ID" value="QAA-TC-519"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyCrossDatasetRuleForMaterialToHersChange"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Process Log[QAA-TC-710]">
+        <parameter name="TC_ID" value="QAA-TC-710"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyProcessLog"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify The DIW Dataset Type In Metric Widget [QAA-624,QAA-TC-638,QAA-TC-640,QAA-TC-641]">
+        <parameter name="TC_ID" value="QAA-TC-624"/>
+        <classes>
+            <class name="Test.DiwAndDashboardsTestcases">
+                <methods>
+                    <include name="verifyTheDIWDatasetTypeInMetricWidget"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="TEST RUN XML" verbose="10" parallel="tests"
+       thread-count="3" allow-return-values="true">
+
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+<!--	<test name="Record change process with external reference field [QAA-TC-547/QAA-TC-548]">-->
+<!--		<parameter name="TC_ID" value="QAA-TC-547"/>-->
+<!--		<classes>-->
+<!--			<class name="Test.HighLevelTestcases">-->
+<!--				<methods>-->
+<!--					<include name="verifyRecordCreationAndChangeScenarioWithExternalLookupField"/>-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+<!--	<test name="Verify Dropdown Sync Functionality Is Working [QAA-TC-565]">-->
+<!--		<parameter name="TC_ID" value="QAA-TC-565" />-->
+<!--		<classes>-->
+<!--			<class name="Test.HighLevelTestcases">-->
+<!--				<methods>-->
+<!--					<include name="verifyDropdownSyncFunctionalityIsWorking" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+<!--	<test name="To Verify Uploaded Dropdown Values In List Type Fields [QAA-TC-797]">-->
+<!--		<parameter name="TC_ID" value="QAA-TC-797"/>-->
+<!--		<classes>-->
+<!--			<class name="Test.DropdownUploadTestcases">-->
+<!--				<methods>-->
+<!--					<include name="verifyDropdownUpload"/>-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+	<test name="Verify Duplicate Rule[QAA-TC-485/13082/13460/13452/13450]">
+		<parameter name="TC_ID" value="QAA-TC-485"/>
+		<classes>
+			<class name="Test.DIW_Duplicate_Rule">
+				<methods>
+					<include name="verifyDuplicateRuleForDIW"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify the invite member [QAA-TC-589]">
+		<parameter name="TC_ID" value="QAA-TC-589"/>
+		<classes>
+			<class name="Test.inviteUserAndPartnerTestCases">
+				<methods>
+					<include name="verifyThatInviteMemberBulk"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Decision Rule Table [QAA-TC-457]">
+		<parameter name="TC_ID" value="QAA-TC-457"/>
+		<classes>
+			<class name="Test.Decisiontablepage">
+				<methods>
+					<include name="decisionTableFunctionality"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Data scope Filters Cases [QAA-TC-596]">
+		<parameter name="TC_ID" value="QAA-TC-596"/>
+		<classes>
+			<class name="Test.verifyDatascopeFiltersinDIWTestCases">
+				<methods>
+					<include name="verifyDataScopeFiltersForHeaderAndHierarchyFields"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="To verify Dataset Reference Configuration [QAA-TC-549/TC-10571/TC-10576/TC-10579/TC-10631/TC-10634/TC-10635]">
+		<parameter name="TC_ID" value="QAA-TC-549" />
+		<classes>
+			<class name="Test.EditDatasetTestCases">
+				<methods>
+					<include name="verifyDatasetReferenceConfiguration" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+</suite>

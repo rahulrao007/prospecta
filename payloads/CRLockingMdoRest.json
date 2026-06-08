@@ -1,0 +1,193 @@
+{
+  "mdoRecordES": {
+    "strId": "1",
+    "hdvs": {
+      "FLD_114374498": {
+        "fId": "FLD_114374498",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "Alternate test field"
+      },
+      "FLD_872765026": {
+        "fId": "FLD_872765026",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "Material typetest"
+      },
+      "FLD_758134135": {
+        "fId": "FLD_758134135",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "Material type1"
+      },
+      "FLD_959835963": {
+        "fId": "FLD_959835963",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "Manufacturer"
+      },
+      "FLD_615712673": {
+        "fId": "FLD_615712673",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "Description"
+      },
+      "FLD_942535223": {
+        "fId": "FLD_942535223",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "Country"
+      },
+      "FLD_555081818": {
+        "fId": "FLD_555081818",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "test1"
+      },
+      "FLD_826544989": {
+        "fId": "FLD_826544989",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "test1"
+      },
+      "FLD_568492987": {
+        "fId": "FLD_568492987",
+        "vc": [
+          {
+            "c": null,
+            "t": null,
+            "l": null
+          }
+        ],
+        "ls": "Automation Number"
+      }
+    },
+    "hyvs": {
+      "2": {
+        "rows": [
+          {
+            "FLD_548143688": {
+              "fId": "FLD_548143688",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "ls": "Plant"
+            },
+            "FLD_071563655": {
+              "fId": "FLD_071563655",
+              "vc": [
+                {
+                  "c": null,
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "ls": "Sap field"
+            },
+            "FLD_709917992": {
+              "fId": "FLD_709917992",
+              "vc": [
+                {
+                  "c": null,
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "ls": "plant text"
+            },
+            "FLD_262785493": {
+              "fId": "FLD_262785493",
+              "vc": [
+                {
+                  "c": null,
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "ls": "datatset ref"
+            }
+          }
+        ],
+        "def": null
+      }
+    }
+  },
+  "controlData": {
+    "recordNumber": null,
+    "moduleId": 944843,
+    "tenantId": "998888",
+    "crId": null,
+    "parentCrId": null,
+    "processId": null,
+    "eventId": 1,
+    "massId": null,
+    "taskId": null,
+    "referenceId": null,
+    "layoutId": "",
+    "userId": "dushyant.parashar@prospecta.com",
+    "roleId": null,
+    "language": null,
+    "processFlowContainerId": null,
+    "processFlowId": null,
+    "isDynUpdate": false,
+    "targetUserId": null,
+    "taskComment": null,
+    "isRetrigger": false,
+    "processType": null,
+    "schemaId": null,
+    "runId": null,
+    "stepId": null,
+    "draftedOn": null,
+    "ruleData": [],
+    "emailId": "dushyant.parashar@prospecta.com",
+    "userName": "22bf2474-d518-480e-b3aa-1077d0cacded",
+    "excelRow": null,
+    "draftId": null,
+    "scheduleJobInfo": null,
+    "draft": false
+  }
+}

@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="High Level Automation Suite Regression 5" verbose="10" parallel="tests"
+       thread-count="4" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+    <test name="Verify Duplicate Rule[QAA-TC-485/13082/13460/13452/13450]">
+        <parameter name="TC_ID" value="QAA-TC-485"/>
+        <classes>
+            <class name="Test.DIW_Duplicate_Rule">
+                <methods>
+                    <include name="verifyDuplicateRuleForDIW"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That The User Able To Find That If Field Value Is Greater Than 5000 Then Record Will Move To Reviewer 2 Step Workflow_4 [QAA-TC-460]">
+        <parameter name="TC_ID" value="QAA-TC-460"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyThatTheUserAbleToFindThatIfFieldValueIsGreaterThan5000ThenRecordWillMoveToReviewer2StepWorkflow4"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="QAA-431 [QAA-TC-4] [QAA-TC-425] [QAA-TC-432] [QAA-TC-459] [QAA-TC-455]">
+        <parameter name="TC_ID" value="QAA-TC-425"/>
+        <parameter name="testCaseId's" value="[QAA-TC-425] [QAA-TC-432] [QAA-TC-459] [QAA-TC-455] [QAA-TC-4]"/>
+        <classes>
+            <class name="Test.MyWorkspaceFunctionalityTestCases">
+                <methods>
+                    <include name="userIsAbleToAddExistingDashboardToTheHomePage"/>
+                    <include name="creatingDashboardFromHomepage"/>
+                    <include name="rearrangeDashboardsByShuffling"/>
+                    <include name="verifyUserIsAbleToRemoveDashboardFromHomepage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With remove leading spaces [QAA-TC-423]">
+        <parameter name="TC_ID" value="QAA-TC-423"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTransformationRuleOfTypeEMPTYSPACEWithRemoveLeadingSpacesOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With add leading zeros [QAA-TC-424]">
+        <parameter name="TC_ID" value="QAA-TC-424"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTransformationRuleOfTypeZeroWithAddLeadingZeroesOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Daxe execution script with all transformation methods [QAA-TC-442]">
+        <parameter name="TC_ID" value="QAA-TC-442"/>
+        <classes>
+            <class name="Test.DaxeTransformationTestCases">
+                <methods>
+                    <include name="transformationWithDaxe"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That Profile Dropdown Setting And Team Section Is Visible [QAA-TC-587/TC-594/TC-595/TC-981/TC-6191/TC-1116/TC-1117/TC-5935/TC-12484/TC-1119/TC-1120/TC-1121/TC-12566/TC-12568/TC-12480/TC-1102/TC-12573/TC-12604/TC-12605]">
+        <parameter name="TC_ID" value="QAA-TC-587"/>
+        <classes>
+            <class name="Test.inviteUserAndPartnerTestCases">
+                <methods>
+                    <include name="verifyThatProfileDropdownSettingAndTeamSectionIsVisible"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!--Commented because Invite button not appear due to new implementation and don't have access too-->
+    <!--	<test name="Verify the invite member [QAA-TC-588]">-->
+    <!--		<parameter name="TC_ID" value="QAA-TC-588" />-->
+    <!--		<classes>-->
+    <!--			<class name="Test.inviteUserAndPartnerTestCases">-->
+    <!--				<methods>-->
+    <!--					<include name="verify_That_Invite_Partner_Or_Member_Is_Working" />-->
+    <!--				</methods>-->
+    <!--			</class>-->
+    <!--		</classes>-->
+    <!--	</test>-->
+
+    <test name="Verify the invite member [QAA-TC-589]">
+        <parameter name="TC_ID" value="QAA-TC-589"/>
+        <classes>
+            <class name="Test.inviteUserAndPartnerTestCases">
+                <methods>
+                    <include name="verifyThatInviteMemberBulk"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Task Administration Functionality [QAA-TC-539]">
+        <parameter name="TC_ID" value="QAA-TC-539"/>
+        <classes>
+            <class name="Test.TaskAdministrationTestCases">
+                <methods>
+                    <include name="verifyFirstTask"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That User Able To Apply The Filters Of Task Assigned To The Users [QAA-TC-6375]">
+        <parameter name="TC_ID" value="QAA-TC-6375"/>
+        <classes>
+            <class name="Test.TaskAdministrationTestCases">
+                <methods>
+                    <include name="verify_That_User_Able_To_Apply_The_Filters_Of_Task_Assigned_To_The_Users"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That User Able To Unclaim Multiple Records [QAA-TC-6377]">
+        <parameter name="TC_ID" value="QAA-TC-6377"/>
+        <classes>
+            <class name="Test.TaskAdministrationTestCases">
+                <methods>
+                    <include name="verify_That_User_Able_To_Unclaim_Multiple_Records"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="verify That User Able To Assign One Or More Task From One User To Another User [QAA-TC-6379]">
+        <parameter name="TC_ID" value="QAA-TC-6379"/>
+        <classes>
+            <class name="Test.TaskAdministrationTestCases">
+                <methods>
+                    <include name="verify_That_User_Able_To_Assign_One_Or_More_Task_From_One_User_To_Another_User"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Delegate functionality [QAA-437] [QAA-TC-574/TC-13926]">
+        <parameter name="TC_ID" value="QAA-TC-574"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="delegateFunctionality574"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!--commented due to captcha issue on yopmail-->
+    <!--	<test name="verify email functionality in delegate record [QAA-437] [QAA-TC-575]">-->
+    <!--		<parameter name="TC_ID" value="QAA-TC-575"/>-->
+    <!--		<classes>-->
+    <!--			<class name="Test.DelegatingRecordTestCases">-->
+    <!--				<methods>-->
+    <!--					<include-->
+    <!--							name="email_Notification_Triggered_Functionality_Test"/>-->
+    <!--				</methods>-->
+    <!--			</class>-->
+    <!--		</classes>-->
+    <!--	</test>-->
+
+    <test name="Verify chat functionality in delegate record [QAA-437] [QAA-TC-576]">
+        <parameter name="TC_ID" value="QAA-TC-576"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="chatFunctionalityTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify unauthorized data functionality in delegate [QAA-437] [QAA-TC-585/TC-13928]">
+        <parameter name="TC_ID" value="QAA-TC-585"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="verifyUnauthorizedFunctionalityTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify record rejection functionality in delegate [QAA-437] [QAA-TC-586]">
+        <parameter name="TC_ID" value="QAA-TC-586"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="rejectRecordFunctionalityTests"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify rule description with retrigger daxe And Integration [QAA-497] [QAA-TC-742/13660]">
+        <parameter name="TC_ID" value="QAA-TC-742"/>
+        <classes>
+            <class name="Test.RuleDescVerifyWithRetriggerDaxeAndIntegrationTestCases">
+                <methods>
+                    <include name="ruleDescVerifyWithRetriggerDaxeAndIntegration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name=" QAA 500/1 Activate and deactivation [QAA-TC-765]">
+        <parameter name="TC_ID" value="QAA-TC-765"/>
+        <classes>
+            <class name="Test.ActivateDeactivateTestCases">
+                <methods>
+                    <include name="userLogin"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name=" QAA 500/2 Activate and deactivation [QAA-TC-766]">
+        <parameter name="TC_ID" value="QAA-TC-766"/>
+        <classes>
+            <class name="Test.ActivateDeactivateTestCases">
+                <methods>
+                    <include name="deactiveUser"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Initial cutover: To verify classification data upload [QAA-461] [QAA-TC-592]">
+        <parameter name="TC_ID" value="QAA-TC-592"/>
+        <classes>
+            <class name="Test.InitialCutoverClassifiacationDataUploadTestCases">
+                <methods>
+                    <include name="classificationDataUpload"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Data scope Filters Cases [QAA-TC-596]">
+        <parameter name="TC_ID" value="QAA-TC-596"/>
+        <classes>
+            <class name="Test.verifyDatascopeFiltersinDIWTestCases">
+                <methods>
+                    <include name="verifyDataScopeFiltersForHeaderAndHierarchyFields"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Decision Rule Table [QAA-TC-457]">
+        <parameter name="TC_ID" value="QAA-TC-457"/>
+        <classes>
+            <class name="Test.Decisiontablepage">
+                <methods>
+                    <include name="decisionTableFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That Dashboard Download Functionality [QAA-TC-772]">
+        <parameter name="TC_ID" value="QAA-TC-772"/>
+        <classes>
+            <class name="Test.DashBoardDownalodFunctionalityTestCases">
+                <methods>
+                    <include name="verifyThatDashboardDownloadFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify Dataset Reference Configuration [QAA-TC-549/TC-10571/TC-10576/TC-10579/TC-10631/TC-10634/TC-10635]">
+        <parameter name="TC_ID" value="QAA-TC-549" />
+       <classes>
+            <class name="Test.EditDatasetTestCases">
+                <methods>
+                    <include name="verifyDatasetReferenceConfiguration" />
+               </methods> 
+           </class> 
+        </classes>
+  </test>
+
+</suite>

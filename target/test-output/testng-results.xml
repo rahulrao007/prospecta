@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[<font color = 'blue'><b><u><br>QAA-TC-386: To verify Auto claim functionality</u></b></font>]]>
+    </line>
+    <line>
+      <![CDATA[<br><b>Script start time: 2025/08/25 18:13:00</b>]]>
+    </line>
+    <line>
+      <![CDATA[<br>Step 1 : Open the browser]]>
+    </line>
+    <line>
+      <![CDATA[<br>Step 2 : <b>Environment requested: QAR</b>]]>
+    </line>
+    <line>
+      <![CDATA[<br>Step 3 : Enter the URL: https://fuse-int.masterdataonline.com/ngx-auth/en/index.html#/auth/AutoQA/enter-username]]>
+    </line>
+    <line>
+      <![CDATA[<br>Step 4 : <b>Entering username: Automate_initiator_1@prospecta.com</b>]]>
+    </line>
+    <line>
+      <![CDATA[<br><b>Script end time: 2025/08/25 18:15:52</b></br>]]>
+    </line>
+    <line>
+      <![CDATA[<font color = 'blue'><b><u><br><font color = 'red'><b><i><u><br>Fail :: verifyAutoClaimFunctionality</u></i></b></font></u></b></font>]]>
+    </line>
+    <line>
+      <![CDATA[<a href='https://app.testreport.io/qa-java-api/api/v1/user/getImage/SCREENSHOT/verifyAutoClaimFunctionality479.png'> <img src='https://app.testreport.io/qa-java-api/api/v1/user/getImage/SCREENSHOT/verifyAutoClaimFunctionality479.png' height='250' width='500'/> </a>]]>
+    </line>
+    <line>
+      <![CDATA[<font color = 'blue'><b><u><br>Failed Page URL: https://fuse-int.masterdataonline.com/ngx-auth/en/index.html#/auth/AutoQA/enter-username</u></b></font>]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2025-08-25T18:12:57 IST" name="High Level Automation Suite Regression 1" finished-at="2025-08-25T18:15:55 IST" duration-ms="177884">
+    <groups>
+      <group name="core_regression">
+        <method signature="MaterialMasterTestcases.verifyAutoClaimFunctionality(java.lang.String)[pri:0, instance:Test.MaterialMasterTestcases@2f6e28bc]" name="verifyAutoClaimFunctionality" class="Test.MaterialMasterTestcases"/>
+      </group> <!-- core_regression -->
+    </groups>
+    <test started-at="2025-08-25T18:12:57 IST" name="Verifying Auto claim functionality [QAA-TC-386]" finished-at="2025-08-25T18:15:55 IST" duration-ms="177884">
+      <class name="Test.MaterialMasterTestcases">
+        <test-method is-config="true" signature="setUp(java.lang.reflect.Method)[pri:0, instance:Test.MaterialMasterTestcases@2f6e28bc]" started-at="2025-08-25T18:12:57 IST" name="setUp" finished-at="2025-08-25T18:13:00 IST" duration-ms="3118" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void Test.MaterialMasterTestcases.verifyAutoClaimFunctionality(java.lang.String) throws java.lang.InterruptedException,java.io.IOException,java.lang.Exception]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verifyAutoClaimFunctionality(java.lang.String)[pri:0, instance:Test.MaterialMasterTestcases@2f6e28bc]" started-at="2025-08-25T18:13:00 IST" name="verifyAutoClaimFunctionality" finished-at="2025-08-25T18:15:52 IST" duration-ms="172181" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[QAR]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //p[@class='xsmall strong ng-star-inserted']//..//..//..//input' (tried for 150 second(s) with 500 milliseconds interval)]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of Proxy element for: DefaultElementLocator 'By.xpath: //p[@class='xsmall strong ng-star-inserted']//..//..//..//input' (tried for 150 second(s) with 500 milliseconds interval)
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+at Prospecta@0.0.1-SNAPSHOT/Utils.Common.waitUntilElementToBeVisible(Common.java:464)
+at Prospecta@0.0.1-SNAPSHOT/Page.LoginPage.userLoginProcess(LoginPage.java:53)
+at Prospecta@0.0.1-SNAPSHOT/Page.LoginPage.initiator_SignIn(LoginPage.java:131)
+at Prospecta@0.0.1-SNAPSHOT/Test.MaterialMasterTestcases.verifyAutoClaimFunctionality(MaterialMasterTestcases.java:353)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1575)
+Caused by: org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"xpath","selector":"//p[@class='xsmall strong ng-star-inserted']//..//..//..//input"}
+  (Session info: chrome=139.0.7258.139)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.24.0', revision: '748ffc9bc3'
+System info: os.name: 'Mac OS X', os.arch: 'aarch64', os.version: '14.5', java.version: '23.0.2'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [83c945dcc6ff6d09fcb351014aa5ac14, findElement {value=//p[@class='xsmall strong ng-star-inserted']//..//..//..//input, using=xpath}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 139.0.7258.139, chrome: {chromedriverVersion: 139.0.7258.138 (884e54ea8d4..., userDataDir: /var/folders/tp/lpr_ldk5273...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:65091}, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: mac, proxy: Proxy(), se:cdp: ws://localhost:65091/devtoo..., se:cdpVersion: 139.0.7258.139, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 83c945dcc6ff6d09fcb351014aa5ac14
+at java.base/jdk.internal.reflect.DirectConstructorHandleAccessor.newInstance(DirectConstructorHandleAccessor.java:62)
+at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:501)
+at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:485)
+at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:545)
+at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:368)
+at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:362)
+at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+at jdk.proxy2/jdk.proxy2.$Proxy34.isDisplayed(Unknown Source)
+at org.openqa.selenium.support.ui.ExpectedConditions.elementIfVisible(ExpectedConditions.java:304)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:290)
+at org.openqa.selenium.support.ui.ExpectedConditions$10.apply(ExpectedConditions.java:287)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:203)
+... 24 more
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+            <line>
+              <![CDATA[<font color = 'blue'><b><u><br>QAA-TC-386: To verify Auto claim functionality</u></b></font>]]>
+            </line>
+            <line>
+              <![CDATA[<br><b>Script start time: 2025/08/25 18:13:00</b>]]>
+            </line>
+            <line>
+              <![CDATA[<br>Step 1 : Open the browser]]>
+            </line>
+            <line>
+              <![CDATA[<br>Step 2 : <b>Environment requested: QAR</b>]]>
+            </line>
+            <line>
+              <![CDATA[<br>Step 3 : Enter the URL: https://fuse-int.masterdataonline.com/ngx-auth/en/index.html#/auth/AutoQA/enter-username]]>
+            </line>
+            <line>
+              <![CDATA[<br>Step 4 : <b>Entering username: Automate_initiator_1@prospecta.com</b>]]>
+            </line>
+            <line>
+              <![CDATA[<br><b>Script end time: 2025/08/25 18:15:52</b></br>]]>
+            </line>
+            <line>
+              <![CDATA[<font color = 'blue'><b><u><br><font color = 'red'><b><i><u><br>Fail :: verifyAutoClaimFunctionality</u></i></b></font></u></b></font>]]>
+            </line>
+            <line>
+              <![CDATA[<a href='https://app.testreport.io/qa-java-api/api/v1/user/getImage/SCREENSHOT/verifyAutoClaimFunctionality479.png'> <img src='https://app.testreport.io/qa-java-api/api/v1/user/getImage/SCREENSHOT/verifyAutoClaimFunctionality479.png' height='250' width='500'/> </a>]]>
+            </line>
+            <line>
+              <![CDATA[<font color = 'blue'><b><u><br>Failed Page URL: https://fuse-int.masterdataonline.com/ngx-auth/en/index.html#/auth/AutoQA/enter-username</u></b></font>]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- verifyAutoClaimFunctionality -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult,java.lang.String)[pri:0, instance:Test.MaterialMasterTestcases@2f6e28bc]" started-at="2025-08-25T18:15:52 IST" name="tearDown" finished-at="2025-08-25T18:15:55 IST" duration-ms="2518" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=verifyAutoClaimFunctionality status=FAILURE method=MaterialMasterTestcases.verifyAutoClaimFunctionality(java.lang.String)[pri:0, instance:Test.MaterialMasterTestcases@2f6e28bc] output=<font color = 'blue'><b><u><br>QAA-TC-386: To verify Auto claim functionality</u></b></font>]]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[QAA-TC-386]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- Test.MaterialMasterTestcases -->
+    </test> <!-- Verifying Auto claim functionality [QAA-TC-386] -->
+  </suite> <!-- High Level Automation Suite Regression 1 -->
+</testng-results>

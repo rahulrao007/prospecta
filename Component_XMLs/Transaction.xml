@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Transaction Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verifying jump to header, hierarchy and grid functionality [QAA-TC-422]">
+        <parameter name="TC_ID" value="QAA-TC-422"/>
+        <classes>
+            <class name="Test.MaterialMasterTestcases">
+                <methods>
+                    <include name="verifyJumpToFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify one column layout functionality [QAA-TC-416]">
+        <parameter name="TC_ID" value="QAA-TC-416"/>
+        <classes>
+            <class name="Test.OneColumnLayoutTestcases">
+                <methods>
+                    <include name="verifyOneColumnLayoutFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verifying Functional Location Creation Flow 8 [QAA-TC-463]">
+        <parameter name="TC_ID" value="QAA-TC-463"/>
+        <classes>
+            <class name="Test.WorkFlowEightTestCases">
+                <methods>
+                    <include name="verifyingFunctionalLocationCreationWorkFlow8"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Save As Draft functionality [QAA-TC-392]">
+        <parameter name="TC_ID" value="QAA-TC-392"/>
+        <classes>
+            <class name="Test.SaveAsDraftTestcases">
+                <methods>
+                    <include name="verifySaveAsDraftFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Creation Process With System Table Changes WorkFlow 11 [QAA-TC-465]">
+        <parameter name="TC_ID" value="QAA-TC-465"/>
+        <classes>
+            <class name="Test.Workflow11Testcases">
+                <methods>
+                    <include name="verifyCreationProcessWithSystemTableChanges"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Create multiple classes and verify at all steps [QAA-TC-557]">
+        <parameter name="TC_ID" value="QAA-TC-557"/>
+        <classes>
+            <class name="Test.MultipleClassesTestCases">
+                <methods>
+                    <include name="multipleClass" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With Concatenation Value [QAA-TC-426] [QAA-378]">
+        <parameter name="TC_ID" value="QAA-TC-426"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include name="verifyTransformationRuleOfTypeConcatenationWithSeparationValueOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To verify Related dataset [QAA-TC-627] [QAA-TC-628]">
+        <parameter name="TC_ID" value="QAA-TC-627" />
+        <classes>
+            <class name="Test.WorkFlowEightTestCases">
+                <methods>
+                    <include name="verifyRelatedDataSetFunctionalLocation" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With remove leading spaces [QAA-TC-423]">
+        <parameter name="TC_ID" value="QAA-TC-423"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include
+                            name="verifyTransformationRuleOfTypeEMPTYSPACEWithRemoveLeadingSpacesOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Transformation Rule With add leading zeros [QAA-TC-424]">
+        <parameter name="TC_ID" value="QAA-TC-424"/>
+        <classes>
+            <class name="Test.TransformationRuleTestcases">
+                <methods>
+                    <include
+                            name="verifyTransformationRuleOfTypeZeroWithAddLeadingZeroesOnTransactionPage"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Decision Rule Table [QAA-TC-457]">
+        <parameter name="TC_ID" value="QAA-TC-457"/>
+        <classes>
+            <class name="Test.Decisiontablepage">
+                <methods>
+                    <include name="decisionTableFunctionality"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verifying Functional Location Creation and editing [QAA-TC-401]">
+        <parameter name="TC_ID" value="QAA-TC-401" />
+        <classes>
+            <class name="Test.WorkFlowEightTestCases">
+                <methods>
+                    <include name="verifyEditFunctionalityFunctionalLocation" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

@@ -1,0 +1,701 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OxygenSquad" verbose="10" parallel="tests"
+	thread-count="4" allow-return-values="true">
+	<listeners>
+		<listener class-name="org.uncommons.reportng.HTMLReporter" />
+		<listener class-name="org.uncommons.reportng.JUnitXMLReporter" />
+	</listeners>
+	<parameter name="env" value="QAR" />
+
+	<test
+		name="Verify external validation rule on step and validation rule WIH (Fill incorrect data at initiator step)">
+		<parameter name="TC_ID" value="O2-TC-215" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="verifyExternalValidationWithWrongData" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Verify external validation rule on step and validation rule WIH (Fill correct data at initiator step)">
+		<parameter name="TC_ID" value="O2-TC-214" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="verifyExternalValidationWithCorrectData" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Verifying Create DQ Matrix Functionality External Functionality [O2-139]">
+		<parameter name="TC_ID" value="O2-TC-222" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="createDQMatrix" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verifying Success Functionality External Functionality [O2-139]">
+		<parameter name="TC_ID" value="O2-TC-218" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="successExternalValidationRuleVerify" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verifying Error Functionality External Functionality [O2-139]">
+		<parameter name="TC_ID" value="O2-TC-219" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="errorExternalValidationRuleVerify" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Verifying Success Count Functionality External Functionality [O2-139]">
+		<parameter name="TC_ID" value="O2-TC-220" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="successExternalValidationRuleCountVerify" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="Verifying Error Count Functionality External Functionality [O2-139]">
+		<parameter name="TC_ID" value="O2-TC-221" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="errorExternalValidationRuleCountVerify" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="To verify Rest type Connection configuration and Related interface creation [O2-122]">
+		<parameter name="TC_ID" value="O2-TC-216" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="restTypeSystemCreation" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verifying DQ Score with External validation rule for Success">
+		<parameter name="TC_ID" value="O2-TC-218" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include
+						name="verifyRecordCreationThroughMDORestSuccessStatusForDqScore" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verifying DQ Score with External validation rule for ERROR">
+		<parameter name="TC_ID" value="O2-TC-219" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include
+						name="verifyRecordCreationThroughMDORestErrorStatusForDqScore" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="To verify external validation rule in excel[QAA-O2-121]">
+		<parameter name="TC_ID" value="QAA-O2-121" />
+		<classes>
+			<class name="Test.ExternalValidationInExcelTestCases">
+				<methods>
+					<include name="verifyExternalValidationRuleInExcel" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test
+		name="To verify External Validate rule Creation edit rule duplicate rule delete rule O2-TC-217 and O2-TC-60">
+		<parameter name="TC_ID" value="O2-TC-217" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="verifyExternalValidationRule" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+		name="To verify that the user is able Create new interface of enrichment type and able to assign it to flow (integration WIH)">
+		<parameter name="TC_ID" value="O2-TC-124" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="enrichmentTypeInterface" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test
+		name="To verify that user is able to add flow with HTTP WIH , External Validation Rule WIH and External validation Rule Human at Task into the package, and Export to a different Tenant.">
+		<parameter name="TC_ID" value="O2-TC-197" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include
+						name="packageImportExportForThirdPartyValidationAndIntergartion" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="To Verify ExternalValidation rule in DIW">
+		<parameter name="TC_ID" value="O2-121" />
+       <classes>
+            <class name="Test.ExternalValidationRuleTestCases">
+                <methods>
+					<include name="externalValidationInDiw" />
+               </methods> 
+           </class> 
+        </classes>
+    </test>
+    <test name="Verify One View For Non Admin">
+		<parameter name="TC_ID" value="O2-Tc-300" />
+        <classes>
+            <class name="Test.OneViewTestCases">
+                <methods>
+					<include name="defaultStateOfOneViewForNonAdminUser" />
+                </methods>
+            </class> 
+        </classes>
+    </test>
+    
+    <test name="Verify One View For Admin [TC-12670/TC-12671/TC-12672/TC-12674/TC-12676]">
+		<parameter name="TC_ID" value="O2-Tc-299" />
+        <classes>
+            <class name="Test.OneViewTestCases">
+                <methods>
+					<include name="defaultStateOfOneViewForAdminUser" />
+                </methods>
+            </class> 
+        </classes>
+    </test>
+	<test name=" Verify If dataset level restrictions are applied, respective users can only maintain One view setting for those datasets.">
+		<parameter name="TC_ID" value="O2-287" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verifyOneViewPrivilegeWithDatasetRestriction" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="Verify that one view and list view choice will be remembered for the next login [QAA-TC-294]">
+		<parameter name="TC_ID" value="QAA-TC-294" />
+        <classes>
+            <class name="Test.OneViewTestCases">
+                <methods>
+					<include
+						name="verifyThatOneViewAndListViewChoiceWillBeRememberedForTheNextLogin" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+	<test name="Verify that one view is not applicable for system datasets. [O2-TC-267]">
+		<parameter name="TC_ID" value="O2-TC-267" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verifyOneViewNotForSystemDataset" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="Attachment and short description config in header Widget [QAA-TC-289]">
+		<parameter name="TC_ID" value="QAA-TC-289" />
+        <classes>
+            <class name="Test.OneViewTestCases">
+                <methods>
+					<include
+						name="attachment_And_Short_Description_Config_In_Header_Widget" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+    <test name="Verify all icons on screen in One View [QAA-TC-306]">
+		<parameter name="TC_ID" value="QAA-TC-306" />
+        <classes>
+            <class name="Test.OneViewTestCases">
+                <methods>
+					<include name="verify_All_Icons_On_Screen_Existing_Features" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    
+     <test name="Verify that the system prevents assigning this rule type in a schema where Description type or Duplicate type rules are already assigned[O2-TC-43]">
+		<parameter name="TC_ID" value="O2-TC-43" />
+        <classes>
+            <class name="Test.ExternalValidationRuleTestCases">
+                <methods>
+					<include
+						name="verifyThatSystemPreventsAssigningExternalRuleinschemaWhereDescriptiontypeorDuplicatetypeRulesareAlreadyAssigned" />
+                </methods>
+            </class> 
+        </classes>
+    </test>
+    
+     <test name="verify The Behavior When Assigning the ExternalLookupRule to the Maximum limit of Two rules in one schema[O2-TC-50">
+		<parameter name="TC_ID" value="O2-TC-50" />
+        <classes>
+            <class name="Test.ExternalValidationRuleTestCases">
+                <methods>
+					<include
+						name="verifyTheBehaviorWhenAssigningtheExternalLookupRuletotheMaximumlimitofTworulesinoneschema" />
+                </methods>
+            </class> 
+        </classes>
+    </test>
+    
+     <test name="Verify that the interfaces are getting filtered out as per the applied filter[O2-TC-336">
+		<parameter name="TC_ID" value="O2-TC-336" />
+        <classes>
+            <class name="Test.ExternalValidationRuleTestCases">
+                <methods>
+					<include
+						name="verifyThatTheInterfacesAreGettingFilteredOutAsPerTheAppliedFilter" />
+                </methods>
+            </class> 
+        </classes>
+    </test>
+
+    <test name="Verify rest adapter WIH with changes data WIH. O2 - 270,344">
+		<parameter name="TC_ID" value="O2-270" />
+        <classes>
+            <class name="Test.ExternalValidationRuleTestCases">
+                <methods>
+					<include name="verifyRestAdapterWIHChangesOnly" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Verify rest adapter WIH with complete data O2-125,127,128,228,268,1702">
+		<parameter name="TC_ID" value="O2-125" />
+        <classes>
+            <class name="Test.ExternalValidationRuleTestCases">
+                <methods>
+					<include name="verifyRestAdapterWIHCompleteData" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+	<test name="To verify that we can only assign one interface on restadapter WIH">
+		<parameter name="TC_ID" value="O2-TC-273" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="verifyRESTAdaptorInFLow" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify that for other rules interface property is not shown, as should be there only for validation type rules">
+		<parameter name="TC_ID" value="O2-TC-273" />
+		<classes>
+			<class name="Test.ExternalValidationRuleTestCases">
+				<methods>
+					<include name="validateInterfacePropertyForRule" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Data Record Widget - key Fields [QAA-TC-209,310,311,312,314]">
+		<parameter name="TC_ID" value="QAA-TC-209" />
+        <classes>
+            <class name="Test.OneViewTestCases">
+                <methods>
+					<include name="verify_KeyFields_DataRecord_Widget" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <test name="Data Record Widget - complaint and non-complaint [O2-TC-308,O2-TC-313]">
+		<parameter name="TC_ID" value="O2-TC-308" />
+        <classes>
+            <class name="Test.OneViewTestCases">
+                <methods>
+					<include
+						name="data_Record_Widget_Complaint_And_Non_Complaint" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+	<test name="Verify DQM Improvement for Threshold. [O2-TC-330,O2-TC-331,O2-TC-333,O2-TC-334]">
+		<parameter name="TC_ID" value="O2-409" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="DQM_Improvement" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify DQM Widget In One View. [O2-TC-323,O2-TC-324,O2-TC-325,O2-TC-326,O2-TC-327,O2-TC-328,O2-TC-329]">
+		<parameter name="TC_ID" value="O2-409" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="DQM_widget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	 <test name="TestCase: Cancelled requests not covered in CR widget: O2-TC:321">
+		<parameter name="TC_ID" value="O2-410" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verifyCancelledRequestNotCoveredInCRwidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="TestCase: Change request and Attachments widget:TestCase: Cancelled requests not covered in CR widget: O2-TC:335, 322, 317, 316, 315, 318">
+		<parameter name="TC_ID" value="O2-410" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="changeRequestAndAttachmentsWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="TestCase: Recent activity widget (Creation and change): O2-TC:349, 350, 352">
+		<parameter name="TC_ID" value="O2-349" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verify_Recent_Activity_Creation_Change" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="TestCase: Recent activity widget cancel (Creation): O2-TC:351">
+		<parameter name="TC_ID" value="O2-351" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verify_Recent_Activity_Cancel_CreationProcess" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="TestCase: Recent activity widget delta sync : O2-TC:386">
+		<parameter name="TC_ID" value="O2-386" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verify_Recent_Activity_Delta" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="TestCase: Recent activity widget (Excel) : O2-TC:387">
+		<parameter name="TC_ID" value="O2-387" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verify_Recent_Activity_Record_Created_Through_Excel" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="TestCase: Recent activity widget Initial cutover : O2-TC:369">
+		<parameter name="TC_ID" value="O2-369" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verify_Recent_Activity_Initial" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verify Column filters for org level widget[TC-ID:373, 401">
+		<parameter name="TC_ID" value="O2-467" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verifyColumnSearchForDateTypeFieldsInOrgLevelWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="Verify Column filters for org level widget[TC-ID:355, 356, 363, 357, 358]">
+		<parameter name="TC_ID" value="O2-467" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verifyColumnSearchForTextTypeFieldsInOrgLevelWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="Verify Column filters for org level widget[TC-ID:355, 356, 363, 398]">
+		<parameter name="TC_ID" value="O2-467" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verifyColumnSearchForListTypeFieldsInOrgLevelWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+
+	<test name="TestCase: Creating Record Via MDO REST with Multiple Hierarchies.">
+		<parameter name="TC_ID" value="O2-405" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="createRecordViaMDOREST" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="To Verify the Default State Message When No hierarchy is maintained for the Dataset In ORG LEVEL Widget.O2-Tc-382">
+		<parameter name="TC_ID" value="O2-405" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="validateDefaultSateWhenNoHierarchyIsMaintained" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="To Verify the Default State Message When hierarchy is maintained for the Dataset In ORG LEVEL Widget.">
+		<parameter name="TC_ID" value="O2-405" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="validateOrgLevelConfigurations" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="TestCase: Verify Similar Records Widget. [O2-405, O2-403, O2-404, O2-407]">
+		<parameter name="TC_ID" value="O2-405" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verify_Similar_Records_Widget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="TestCase: Verify Similar Records Widget Non Admin">
+		<parameter name="TC_ID" value="O2-406" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include name="verify_Similar_Records_Widget_Non_Admin" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	
+	<test name="TestCase: Verify column filters for text type fields in related data Widget[TC-ID:418, 419, 420, 416,417,421,422,423,426,427,428]">
+		<parameter name="TC_ID" value="O2-419" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verifyColumnSearchForTextTypeFieldsInRelatedDataWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	
+	<test name="TestCase:Verify column filters for List type fields in related data Widget[TC-ID:418, 419, 420, 416,417,426,427,428]">
+		<parameter name="TC_ID" value="O2-418" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verifyColumnSearchForListTypeFieldsInRelatedDataWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	
+	<test name="TestCase: Verify column filters for text type fields in related data Widget[425, 426,427,428]">
+		<parameter name="TC_ID" value="O2-425" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="verifyColumnSearchForDateTypeFieldsInRelatedDataWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test name="TestCase: validateDefaultSateWhenNoRelatedDatasetIsMaintained [O2-TC-430,O2-TC-435] ">
+		<parameter name="TC_ID" value="O2-563" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="validateDefaultSateWhenNoRelatedDatasetIsMaintained" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+<!--	<test name="TestCase: createRecordViaMDORESTConfigurationTenantRelatedData">-->
+<!--		<parameter name="TC_ID" value="O2-563" />-->
+<!--		<classes>-->
+<!--			<class name="Test.OneViewTestCases">-->
+<!--				<methods>-->
+<!--					<include name="createRecordViaMDORESTConfigurationTenantRelatedData" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+
+<!--	<test name="TestCase: validateRelatedDataWidgetConfigurations  [O2-TC-409,O2-TC-410,O2-TC-411,O2-TC-412,O2-TC-413,O2-TC-431,O2-TC-432,O2-TC-434]">-->
+<!--		<parameter name="TC_ID" value="O2-563" />-->
+<!--		<classes>-->
+<!--			<class name="Test.OneViewTestCases">-->
+<!--				<methods>-->
+<!--					<include name="validateRelatedDataWidgetConfigurations" />-->
+<!--				</methods>-->
+<!--			</class>-->
+<!--		</classes>-->
+<!--	</test>-->
+	<test
+		name="TestCase: Combined - validateRelatedDataWidgetConfigurations, createRecordViaMDORESTConfigurationTenantRelatedData">
+		<parameter name="TC_ID" value="O2-563" />
+		<classes>
+			<class name="Test.OneViewTestCases">
+				<methods>
+					<include
+						name="createRecordViaMDORESTConfigurationTenantRelatedData" />
+					<include name="validateRelatedDataWidgetConfigurations" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="Verify DQM Widget(O2-777, O2-778) O2-TC-559,575,576, 655, 640">
+        <parameter name="TC_ID" value="O2-TC-559" />
+        <classes>
+            <class name="Test.DQMViewTestCases">
+                <methods>
+                   <include name="verifyDataQualityMatrixWidgetandMatrixCreationGuardrail" />
+                    <include name="verifyDqmDefaultViewAndPrivileges" />
+                </methods>
+            </class> 
+        </classes>
+    </test>
+
+	<test
+		name="Verify DQM widget - data count, compliant, nonCompliant, partialCompliant">
+		<parameter name="TC_ID" value="O2_TC-566" />
+		<classes>
+			<class name="Test.DQMViewTestCases">
+				<methods>
+					<include
+						name="verifyRecordsCompliantNonCompliantAndCompliantWidget" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	<test name="Verify package movement of Request type fileds: O2-TC-533">
+		<parameter name="TC_ID" value="O2-TC-533"/>
+		<classes>
+			<class name="Test.EditDatasetTestCases">
+				<methods>
+					<include name="verifyPackageMovementofRequestTypeFieldsWithToggleOn"/>
+					<include name="verifyPackageMovementofRequestTypeFieldsWithToggleOff"/>
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+	<test
+			name="Verify the DQM View Static Filters">
+		<parameter name="TC_ID" value="O2-TC-673,O2-TC-674,O2-TC-675,O2-TC-676,O2-TC-677,O2-TC-678,O2-TC-689,O2-TC-690" />
+		<classes>
+			<class name="Test.DQMViewTestCases">
+				<methods>
+					<include
+							name="VerifyDQMGlobalFilters" />
+				</methods>
+			</class>
+		</classes>
+	</test>
+	
+	<test name="verifyTaskAnalyticsWidgets(Task analytics Widgets : O2-TC_696,697,698,699,700,701,702)">
+		<parameter name="TC_ID" value="O2-TC-696" />
+		<classes>
+			<class name="Test.TaskFolderVerificationTestCases">
+				<methods>
+					<include name="verifyNumOfReq_OpenTasks_SlaBreachesWidgets"/>
+
+				</methods>
+			</class>
+		</classes>
+	</test>
+
+</suite>

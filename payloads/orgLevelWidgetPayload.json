@@ -1,0 +1,2721 @@
+{
+  "mdoRecordES": {
+    "strId": "1",
+    "hdvs": {
+      "FLD_985598568": {
+        "fId": "FLD_985598568",
+        "vc": [
+          {
+            "c": "EA",
+            "t": "Each",
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "STATUS": {
+        "fId": "STATUS",
+        "vc": [
+          {
+            "c": "SYS",
+            "t": null,
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "FLD_875839712": {
+        "fId": "FLD_875839712",
+        "vc": [
+          {
+            "c": "L",
+            "t": "Liter",
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "FLD_399866174": {
+        "fId": "FLD_399866174",
+        "vc": [
+          {
+            "c": "ERSA",
+            "t": "Spare Part",
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "DATEMODIFIED": {
+        "fId": "DATEMODIFIED",
+        "vc": [
+          {
+            "c": "1727675141268",
+            "t": null,
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "USERCREATED": {
+        "fId": "USERCREATED",
+        "vc": [
+          {
+            "c": "2bdc3628-41a1-4051-8269-8346d257d425",
+            "t": null,
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "USERMODIFIED": {
+        "fId": "USERMODIFIED",
+        "vc": [
+          {
+            "c": "2bdc3628-41a1-4051-8269-8346d257d425",
+            "t": null,
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "DATECREATED": {
+        "fId": "DATECREATED",
+        "vc": [
+          {
+            "c": "1727675141268",
+            "t": null,
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "FLD_501476626": {
+        "fId": "FLD_501476626",
+        "vc": [
+          {
+            "c": "1727654400000",
+            "t": null,
+            "l": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": null,
+        "mdoRecord": null
+      },
+      "FLD_001958080": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_001958080"
+      },
+      "FLD_368143974": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_368143974"
+      },
+      "FLD_648847604": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_648847604"
+      },
+      "FLD_526962973": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_526962973"
+      },
+      "FLD_935810150": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_935810150"
+      },
+      "FLD_107292326": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_107292326"
+      },
+      "FLD_889523009": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_889523009"
+      },
+      "FLD_545886285": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_545886285"
+      },
+      "FLD_113206949": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_113206949"
+      },
+      "FLD_608358264": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_608358264"
+      },
+      "FLD_667046804": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_667046804"
+      },
+      "FLD_173672542": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_173672542"
+      },
+      "FLD_769231301": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_769231301"
+      },
+      "FLD_061923879": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_061923879"
+      },
+      "FLD_200287819": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_200287819"
+      },
+      "FLD_921110609": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_921110609"
+      },
+      "FLD_190449789": {
+        "vc": [
+          {
+            "c": "",
+            "t": null
+          }
+        ],
+        "oc": null,
+        "bc": null,
+        "ls": "",
+        "fid": "FLD_190449789"
+      }
+    },
+    "hyvs": {
+      "2": {
+        "rows": [
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "PLANT 0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0002",
+                  "t": "Prospecta US Plant2",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "M1",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0002",
+                  "t": "0002",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0003",
+                  "t": "Melbourne Plant3",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "M2",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "02",
+                  "t": "Individ.requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0002",
+                  "t": "0002",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0004",
+                  "t": "PLANT 0004",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "C",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "PD",
+                  "t": "MRP",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "02",
+                  "t": "Individ.requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0005",
+                  "t": "PLANT 0005",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "ND",
+                  "t": "No planning",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "02",
+                  "t": "Individ.requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "2",
+                  "t": "checkPurchasingGroup",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0007",
+                  "t": "PLANT 0007",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "C",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "P2",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "1010",
+                  "t": "BOILER_HHM",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "C",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "A001",
+                  "t": "Sydney Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "ND",
+                  "t": "No planning",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "CN01",
+                  "t": "Melbourne Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "M2",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDBA",
+                  "t": "Bangalore Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "M0",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "02",
+                  "t": "Individ.requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "2",
+                  "t": "checkPurchasingGroup",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDDL",
+                  "t": "Delhi",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "M0",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "2",
+                  "t": "checkPurchasingGroup",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDMU",
+                  "t": "Mumbai Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDNA",
+                  "t": "Nagpur Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "02",
+                  "t": "Individ.requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "2",
+                  "t": "checkPurchasingGroup",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "P001",
+                  "t": "Prospecta ML",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "ND",
+                  "t": "No planning",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "02",
+                  "t": "Individ.requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "2",
+                  "t": "checkPurchasingGroup",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "PADL",
+                  "t": "Shimla",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "M0",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "PAHA",
+                  "t": "Haridwar",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_489134144": {
+              "fId": "FLD_489134144",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "fId": "FLD_764982625",
+              "vc": [
+                {
+                  "c": "M0",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_766556201": {
+              "fId": "FLD_766556201",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Daily requirements",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "0002",
+                  "t": "0002",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "PRAP",
+                  "t": "Prospecta Sydney",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_075930989": {
+              "fId": "FLD_075930989",
+              "vc": [
+                {
+                  "c": "2",
+                  "t": "checkPurchasingGroup",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_764982625": {
+              "vc": [
+                {
+                  "c": null,
+                  "t": null
+                }
+              ]
+            },
+            "FLD_516755849": {
+              "vc": [
+                {
+                  "c": null,
+                  "t": null
+                }
+              ]
+            },
+            "FLD_239834741": {
+              "vc": [
+                {
+                  "c": null,
+                  "t": null
+                }
+              ]
+            },
+            "FLD_269955247": {
+              "vc": [
+                {
+                  "c": null,
+                  "t": null
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "3": {
+        "rows": [
+          {
+            "FLD_008685737": {
+              "fId": "FLD_008685737",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "Sales Org. 001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_120764349": {
+              "fId": "FLD_120764349",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "Distribtn Channel 01",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          }
+        ]
+      },
+      "5": {
+        "rows": [
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0001",
+                  "t": "PLANT 0001",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "N.A",
+                  "t": "N.A",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0203",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": "New Purchase",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0002",
+                  "t": "Prospecta US Plant2",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "N.A",
+                  "t": "N.A",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0701",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0003",
+                  "t": "Melbourne Plant3",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "N.A",
+                  "t": "N.A",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "3040",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0004",
+                  "t": "PLANT 0004",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "1",
+                  "t": "1",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "3040",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0005",
+                  "t": "PLANT 0005",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": "V3",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0702",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": "New Purchase",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "0007",
+                  "t": "PLANT 0007",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "C",
+                  "t": "V4",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "DAMA",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "A001",
+                  "t": "Sydney Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "C",
+                  "t": "V4",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0702",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": "Inhse/Ext.Proc.",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "1010",
+                  "t": "BOILER_HHM",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": "V3",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0702",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "CN01",
+                  "t": "Melbourne Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "C",
+                  "t": "V4",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "3040",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "X",
+                  "t": "q",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDBA",
+                  "t": "Bangalore Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": "V1",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0702",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDMU",
+                  "t": "Mumbai Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": "V3",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0203",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": "Inhse/Ext.Proc.",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDDL",
+                  "t": "Delhi",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "1",
+                  "t": "1",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0701",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": "Inhse/Ext.Proc.",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "MDNA",
+                  "t": "Nagpur Plant",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "01",
+                  "t": "01(PL01)",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0702",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": "New Purchase",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "P001",
+                  "t": "Prospecta ML",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "B",
+                  "t": "V3",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "9999",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "X",
+                  "t": "q",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "PADL",
+                  "t": "Shimla",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "N.A",
+                  "t": "N.A",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0203",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "A",
+                  "t": "New Purchase",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "PAHA",
+                  "t": "Haridwar",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "1",
+                  "t": "1",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_907709113": {
+              "fId": "FLD_907709113",
+              "vc": [
+                {
+                  "c": "V",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_274894317": {
+              "fId": "FLD_274894317",
+              "vc": [
+                {
+                  "c": "0702",
+                  "t": null,
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            }
+          },
+          {
+            "FLD_056840748": {
+              "fId": "FLD_056840748",
+              "vc": [
+                {
+                  "c": "PRAP",
+                  "t": "Prospecta Sydney",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_729509675": {
+              "fId": "FLD_729509675",
+              "vc": [
+                {
+                  "c": "C",
+                  "t": "V4",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_435018163": {
+              "fId": "FLD_435018163",
+              "vc": [
+                {
+                  "c": "D",
+                  "t": "Damaged",
+                  "l": null
+                }
+              ],
+              "oc": null,
+              "bc": null,
+              "ls": null,
+              "mdoRecord": null
+            },
+            "FLD_081971341": {
+              "vc": [
+                {
+                  "c": null,
+                  "t": null
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "gvs": {}
+  },
+  "controlData": {
+    "draft": false,
+    "eventId": 1,
+    "language": "en",
+    "layoutId": "effb6689-3e5a-4b2c-a8c9-01c2f14e9c0b",
+    "massId": null,
+    "moduleId": "504349",
+    "parentCrId": null,
+    "recordNumber": "",
+    "referenceId": null,
+    "roleId": null,
+    "taskId": null,
+    "tenantId": "0",
+    "userId": "automate_initiator@prospecta.com",
+    "processFlowContainerId": "",
+    "processFlowId": "",
+    "isRetrigger": false
+  },
+  "childRecord": []
+}

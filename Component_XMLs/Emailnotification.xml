@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Email Notification Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify Email Notification In Rejection [QAA-395] [QAA-TC-613][QAA-TC-619]">
+        <parameter name="TC_ID" value="QAA-TC-619"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyEmailNotificationInRejection"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="QAA-506 New implementation in Email WIH [QAA-TC-770]">
+        <parameter name="TC_ID" value="QAA-TC-770" />
+        <classes>
+            <class name="Test.EmailNotificationTestcase">
+                <methods>
+                    <include name="verifyEmailNotification"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!--commented due to captcha issue on yopmail-->
+    <!--	<test name="verify email functionality in delegate record [QAA-437] [QAA-TC-575]">-->
+    <!--		<parameter name="TC_ID" value="QAA-TC-575"/>-->
+    <!--		<classes>-->
+    <!--			<class name="Test.DelegatingRecordTestCases">-->
+    <!--				<methods>-->
+    <!--					<include-->
+    <!--							name="email_Notification_Triggered_Functionality_Test"/>-->
+    <!--				</methods>-->
+    <!--			</class>-->
+    <!--		</classes>-->
+    <!--	</test>-->
+
+</suite>

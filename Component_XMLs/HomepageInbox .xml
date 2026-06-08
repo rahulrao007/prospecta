@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Homepage Inbox Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify That In Completed Folder Record Id Other Data Functionality Should Be Working Fine [QAA-TC-516]">
+        <parameter name="TC_ID" value="QAA-TC-516"/>
+        <classes>
+            <class name="Test.HomePageTestcases">
+                <methods>
+                    <include name="verifyThatInCompletedFolderRecordIdOtherDataFunctionalityShouldBeWorkingFine"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That In In progress Folder Record Id Other Data And Functionality Should Be Working Fine [QAA-TC-94/QAA-TC-95]">
+        <parameter name="TC_ID" value="QAA-TC-94"/>
+        <classes>
+            <class name="Test.HomePageTestcases">
+                <methods>
+                    <include name="verifyThatInInProgressFolderRecordIdOtherDataAndFunctionalityShouldBeWorkingFine"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Inbox Functionality Under Task List [QAA-TC-510]">
+        <parameter name="TC_ID" value="QAA-TC-510"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyInboxFunctionalityUnderTaskList"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify In-Progress in Home Page [QAA-TC-515]">
+        <parameter name="TC_ID" value="QAA-TC-515" />
+        <classes>
+            <class name="Test.HomePageTestcases">
+                <methods>
+                    <include name="verifyInProgressFunctionalityUnderHomePage" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify My Requests Functionality Under HomePage [QAA-TC-520]">
+        <parameter name="TC_ID" value="QAA-TC-520" />
+        <classes>
+            <class name="Test.HomePageTestcases">
+                <methods>
+                    <include name="verifyMyRequestsFunctionalityUnderHomePage" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Delegate functionality [QAA-437] [QAA-TC-574]">
+        <parameter name="TC_ID" value="QAA-TC-574"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="delegateFunctionality574"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Task Administration Functionality [QAA-TC-539]">
+        <parameter name="TC_ID" value="QAA-TC-539"/>
+        <classes>
+            <class name="Test.TaskAdministrationTestCases">
+                <methods>
+                    <include name="verifyFirstTask"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify record rejection functionality in delegate [QAA-437] [QAA-TC-586]">
+        <parameter name="TC_ID" value="QAA-TC-586"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="rejectRecordFunctionalityTests"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify unauthorized data functionality in delegate [QAA-437] [QAA-TC-585]">
+        <parameter name="TC_ID" value="QAA-TC-585"/>
+        <classes>
+            <class name="Test.DelegatingRecordTestCases">
+                <methods>
+                    <include name="verifyUnauthorizedFunctionalityTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify That In INBOX Folder RecordId Other Data And Functionality Should Be Working Fine [QAA-TC-2]">
+        <parameter name="TC_ID" value="QAA-TC-2"/>
+        <classes>
+            <class name="Test.HomePageTestcases">
+                <methods>
+                    <include name="verifyThatInINBOXFolderRecordIdOtherDataAndFunctionalityShouldBeWorkingFine"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Rejection With Parallel Steps [QAA-TC-571]">
+        <parameter name="TC_ID" value="QAA-TC-571"/>
+        <classes>
+            <class name="Test.RejectionWithParallelSteps">
+                <methods>
+                    <include name="verifyRejectionWithParallelStepsTc571"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Rejection With Parallel Steps [QAA-TC-572]">
+        <parameter name="TC_ID" value="QAA-TC-572"/>
+        <classes>
+            <class name="Test.RejectionWithParallelSteps">
+                <methods>
+                    <include name="verifyRejectionWithParallelStepsTc572"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Rejection With Parallel Steps [QAA-TC-573]">
+        <parameter name="TC_ID" value="QAA-TC-573"/>
+        <classes>
+            <class name="Test.RejectionWithParallelSteps">
+                <methods>
+                    <include name="verifyRejectionWithParallelStepsTc573"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>

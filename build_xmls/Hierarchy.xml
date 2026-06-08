@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Hierarchy Scenarios" verbose="10" parallel="tests"
+       thread-count="5" allow-return-values="true">
+    <listeners>
+        <listener class-name="org.uncommons.reportng.HTMLReporter"/>
+        <listener class-name="org.uncommons.reportng.JUnitXMLReporter"/>
+    </listeners>
+    <parameter name="env" value="QAR"/>
+
+    <test name="Verify Record Creation With Multiple Hierarchy [QAA-TC-456]">
+        <parameter name="TC_ID" value="QAA-TC-456"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordCreationWithMultipleHierarchy"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Creation With Single Hierarchy [QAA-TC-450]">
+        <parameter name="TC_ID" value="QAA-TC-450"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordCreationWithSingleHierarchy"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Extend Functionality To Add Hierarchy At Initiator Level [QAA-TC-471]">
+        <parameter name="TC_ID" value="QAA-TC-471"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyExtendFunctionalityToAddHierarchyAtInitiatorLevel"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="To Verify Restrictions for Header , Hierarchy and Grid [QAA-TC-521]">
+        <parameter name="TC_ID" value="QAA-TC-521" />
+        <classes>
+            <class name="Test.DefaultAndRestricationsTestcases">
+                <methods>
+                    <include name="verifyRestrictionsForHeaderHierarchyAndGrid" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Only Allow Extension To New Org Levels Exactly One [QAA-TC-550]">
+        <parameter name="TC_ID" value="QAA-TC-550" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionOnlyAllowExtensionToNewOrgLevelsExactlyOne" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Only Allow Extension To New Org Levels At Most One [QAA-TC-553]">
+        <parameter name="TC_ID" value="QAA-TC-553" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionOnlyAllowExtensionToNewOrgLevelsAtMostOne" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Only Allow Updates For Existing Org Levels At Least One [QAA-TC-561] [QAA-TC-552]">
+        <parameter name="TC_ID" value="QAA-TC-561" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionOnlyAllowUpdatesForExistingOrgLevelsAtLeastOne" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Allow Extension Or Updates For Org levels At Least One [QAA-TC-564] [QAA-TC-552]">
+        <parameter name="TC_ID" value="QAA-TC-564" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionAllowExtensionOrUpdatesForOrgLevelsAtLeastOne" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Allow View Only [QAA-TC-567]">
+        <parameter name="TC_ID" value="QAA-TC-567" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionAllowViewOnly" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Only Allow Updates For Existing Org Levels Exactly One [QAA-TC-559] [QAA-TC-552]">
+        <parameter name="TC_ID" value="QAA-TC-559" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionOnlyAllowUpdatesForExistingOrgLevelsExactlyOne" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Only Allow Updates For Existing Org Levels At Most One [QAA-TC-562] [QAA-TC-552]">
+        <parameter name="TC_ID" value="QAA-TC-562" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionOnlyAllowUpdatesForExistingOrgLevelsAtMostOne" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Data Restriction Allow Extension Or Updates To Org Levels At Most One [QAA-TC-566] [QAA-TC-552]">
+        <parameter name="TC_ID" value="QAA-TC-566" />
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyDataRestrictionAllowExtensionOrUpdatesToOrgLevelsAtMostOne" />
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Data scope Filters Cases [QAA-TC-596]">
+        <parameter name="TC_ID" value="QAA-TC-596"/>
+        <classes>
+            <class name="Test.verifyDatascopeFiltersinDIWTestCases">
+                <methods>
+                    <include name="verifyDataScopeFiltersForHeaderAndHierarchyFields"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Allow Update Exactly One [QAA-TC-785]">
+        <parameter name="TC_ID" value="QAA-TC-785"/>
+        <classes>
+            <class name="Test.AllowExtensionOrUpdatesExactlyOneTestCases">
+                <methods>
+                    <include name="allowUpdateExactlyOne"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Allow Extension Exactly One [QAA-TC-786]">
+        <parameter name="TC_ID" value="QAA-TC-786"/>
+        <classes>
+            <class name="Test.AllowExtensionOrUpdatesExactlyOneTestCases">
+                <methods>
+                    <include name="allowExtensionExactlyOne"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Allow Extend Update Exactly One [QAA-TC-563]">
+        <parameter name="TC_ID" value="QAA-TC-563"/>
+        <classes>
+            <class name="Test.AllowExtensionOrUpdatesExactlyOneTestCases">
+                <methods>
+                    <include name="allowExtendUpdateExactlyOne"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Extend To Multiple Hierarchies At Requestor In Case Of Change Scenario [QAA-TC-514]">
+        <parameter name="TC_ID" value="QAA-TC-514"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordExtendToMultipleHierarchiesAtRequestorInCaseOfChangeScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Change With Single Hierarchy [QAA-TC-484]">
+        <parameter name="TC_ID" value="QAA-TC-484"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordChangeWithSingleHierarchy"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+    <test name="Verify Record Extend To New Hierarchies At Requestor In Case Of Change Scenario [QAA-TC-511]">
+        <parameter name="TC_ID" value="QAA-TC-511"/>
+        <classes>
+            <class name="Test.HighLevelTestcases">
+                <methods>
+                    <include name="verifyRecordExtendToNewHierarchiesAtRequestorInCaseOfChangeScenario"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
